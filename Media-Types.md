@@ -39,13 +39,13 @@ All media-types have a related XML schema. To avoid duplicating schema declarati
 
 When using XML as media type format it is required to use the XML name-space  <span><span class="attribute-name"> </span>"<a class="attribute-value">http://services.worlddancesport.org/api</a>"</span> . See any example below.
 
-<table class="wysiwyg-macro" data-macro-name="note" data-macro-id="c635077a-4313-4649-b673-4adc473404c7" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vdGV9&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="RICH_TEXT">
+<table>
 
 <tbody>
 
 <tr>
 
-<td class="wysiwyg-macro-body">
+<td>
 
 Viewing the XML examples below with a browser might not show the xmlns attribute. Please view the document's source code to see all details.
 
@@ -63,37 +63,37 @@ Viewing the XML examples below with a browser might not show the xmlns attribute
 
 This media type contains a list of competitions.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -103,31 +103,31 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition Id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -137,31 +137,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the competition
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -171,31 +171,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 lastmodifiedDate
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 dateTime
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The last time this competition was updated
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -217,37 +217,37 @@ no
 
 This media type contains a single competition.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -257,31 +257,31 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition Id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -291,31 +291,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 discipline
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The discipline
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -325,31 +325,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 age
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The age group
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -359,31 +359,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 coefficient
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition coefficient
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -393,31 +393,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 date
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 date
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The date of the competition
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -427,31 +427,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 division
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-The division (General, Professional, Urban or Disco_and_Stage)
+The division ([list of divisions](http://services.worlddancesport.org/files/schema/1.0/wds-commonTypes.xsd))
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -461,31 +461,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-the ISO country name of where the competition is located at
+the country name of where the competition is located at ([list of countries](http://services.worlddancesport.org/files/schema/1.0/wds-commonTypes.xsd))
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -495,31 +495,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 location
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The place the competition is located at (city name)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -529,31 +529,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 type
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The type of competition
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -563,31 +563,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 lastmodifiedDate
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 dateTime
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The last time this competition was updated
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -597,19 +597,19 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 status
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 <div class="content-wrapper">
 
@@ -647,13 +647,13 @@ Valid statuses are:
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -677,37 +677,37 @@ no
 
 This media type contains a list of participants.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -717,31 +717,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The Id of the participant
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -751,31 +751,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name of the couple/team/single
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -785,31 +785,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the couple/team/single
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -819,31 +819,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 number
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The start number of the couple/team/single
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -867,37 +867,37 @@ This media type contains a single participant.
 
 An overview of the participant model can also be seen in this [PDF document](http://services.worlddancesport.org/files/Result_model.pdf).
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -907,31 +907,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The id of the participant
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -941,31 +941,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 number
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The start number of the participant
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -975,19 +975,19 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 status
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The status of the participant  
 Valid statuses are:
@@ -1001,13 +1001,13 @@ Valid statuses are:
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1017,31 +1017,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 basepoints
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The base points for the WRL acquired at this competitions.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -1051,19 +1051,19 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 rank
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The rank of the participant.  
 Should multiple participants share the same rank provide the best common rank. So for ranks 15-19 provide 15.  
@@ -1071,13 +1071,13 @@ Setting this to 0 will clear the rank. Leaving it empty will not update the rank
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1087,31 +1087,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name of the participant
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -1121,31 +1121,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the participant
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -1155,31 +1155,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 competitionId
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition id of the participant (not readable)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1189,32 +1189,32 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 coupleId
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The couple Id for this participant (not readable)  
 Only for application/vnd.worlddancesport.participant.couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1224,32 +1224,32 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 teamId
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The team id for this participant (not readable)  
 Only for application/vnd.worlddancesport.participant.team
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1259,50 +1259,50 @@ yes
 
 <tr>
 
-<td colspan="1" class="confluenceTd">personId</td>
+<td>personId</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">
+<td>
 
 The person id (MIN) for this participant (not readable)  
 Only for application/vnd.worlddancesport.participant.single
 
 </td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">yes</td>
+<td>yes</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 rounds
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 list of round
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the results for this participant
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1318,37 +1318,37 @@ The results of a participant are represented by nested lists of round, dance and
 
 The "round" type has the following properties:
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -1358,32 +1358,32 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name of the round.  
 Valid values are : 1,R,2,3,4,5,6,7,8,9 and F
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1393,45 +1393,45 @@ yes
 
 <tr>
 
-<td colspan="1" class="confluenceTd">maxDeviation</td>
+<td>maxDeviation</td>
 
-<td colspan="1" class="confluenceTd">decimal</td>
+<td>decimal</td>
 
-<td colspan="1" class="confluenceTd">Sets the maximum deviation adjudicators are allowed from the median of the other's scores.</td>
+<td>Sets the maximum deviation adjudicators are allowed from the median of the other's scores.</td>
 
-<td colspan="1" class="confluenceTd">yes</td>
+<td>yes</td>
 
-<td colspan="1" class="confluenceTd">yes</td>
+<td>yes</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 dances
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 list of dance
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The dances of this round
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1445,37 +1445,37 @@ yes
 
 The "dance" type has the following properties:
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -1485,43 +1485,32 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name of this dance.  
-Valid names are:
-
-*   SAMBA
-*   CHA CHA CHA
-*   RUMBA
-*   PASO DOBLE
-*   JIVE
-*   WALTZ
-*   TANGO
-*   VIENNESE WALTZ
-*   SLOW FOXTROT
-*   QUICKSTEP
+Valid names are listed in the [XML schema](https://services.worlddancesport.org/files/schema/1.0/wds-commonTypes.xsd)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1531,46 +1520,46 @@ yes
 
 <tr>
 
-<td colspan="1" class="confluenceTd">isGroupDance</td>
+<td>isGroupDance</td>
 
-<td colspan="1" class="confluenceTd">bool</td>
+<td>bool</td>
 
-<td colspan="1" class="confluenceTd">True if this dance was a group dance, false if it was a solo dance.  
+<td>True if this dance was a group dance, false if it was a solo dance.  
 This attribute only applies when OnScale3 scores are used and is false/ignored with any other scoring method.</td>
 
-<td colspan="1" class="confluenceTd">yes</td>
+<td>yes</td>
 
-<td colspan="1" class="confluenceTd">yes</td>
+<td>yes</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 scores
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 list of scores
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The scores of this dance
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1586,37 +1575,37 @@ The score type depends on the judging system used for this round. Currently 3 ju
 
 ### Marks score
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -1626,31 +1615,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 adjudicator
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition official id of the adjudicator who has given this mark .
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1660,19 +1649,19 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 set
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 bool (default=false)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 A mark is set (true) in any case the couple was not required to dance a round.
 
@@ -1681,13 +1670,13 @@ A mark is set (true) in any case the couple was not required to dance a round.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1705,37 +1694,37 @@ If a couple "is set" for a round it is necessary that the couples receives a mar
 
 ### Final score
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -1745,31 +1734,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 adjudicator
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition official id of the adjudicator who has given this rank.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1779,31 +1768,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 rank
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the rank for this dance
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1817,37 +1806,37 @@ yes
 
 ### On-Scale score
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -1857,32 +1846,32 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 adjudicator
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition official id of the adjudicator who has given this score.  
 In case of a reduction it is the official id of the chairman.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1892,31 +1881,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 pb
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Posture, Balance and Coordination
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1926,31 +1915,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 qm
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Quality of Movement
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1960,31 +1949,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 mm
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Movement to music
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -1994,31 +1983,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 ps
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Partnering
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2028,31 +2017,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 cp
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Choreography and Presentation
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2062,31 +2051,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 reduction
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The reduction imposed by the chairman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2100,37 +2089,37 @@ yes
 
 ### On-Scale IDO score
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -2140,32 +2129,32 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 adjudicator
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition official id of the adjudicator who has given this score.  
 In case of a reduction it is the official id of the chairman.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2175,31 +2164,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 t
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Technique
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2209,31 +2198,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 c
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Composition
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2243,31 +2232,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 i
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Image
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2277,31 +2266,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 s
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Show (only in show dance)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2311,31 +2300,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 reduction
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The reduction imposed by the chairman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2349,37 +2338,37 @@ yes
 
 ### On-Scale score (Version 2.0/2.1/3.0)
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -2389,32 +2378,32 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 adjudicator
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The competition official id of the adjudicator who has given this score.  
 In case of a reduction it is the official id of the chairman.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2424,31 +2413,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 tq
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Technical Quality
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2458,31 +2447,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 mm
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Movement to music
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2492,31 +2481,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 ps
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Partnering
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2526,31 +2515,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 cp
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The score for Choreography and Presentation
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2560,31 +2549,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 reduction
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 decimal
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The reduction imposed by the chairman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -2616,37 +2605,37 @@ yes
 
 This media type contains a list of couples.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -2656,19 +2645,19 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The couple Id.  
 The couple id has a prefix:
@@ -2678,13 +2667,13 @@ The couple id has a prefix:
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -2694,31 +2683,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -2728,31 +2717,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The last country of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -2774,37 +2763,37 @@ no
 
 This media type contains a list of all active couples. It is designed to use the couple list in locations without access to the WDSF API.
 
-<table class="wrapped confluenceTable">
+<table>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -2814,19 +2803,19 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The couple Id.  
 The couple id has a prefix
@@ -2836,13 +2825,13 @@ The couple id has a prefix
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -2852,91 +2841,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 displayName
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
-
-no
-
-</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">manName</td>
-
-<td colspan="1" class="confluenceTd">string</td>
-
-<td colspan="1" class="confluenceTd">The name of the man</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">manSurname</td>
-
-<td colspan="1" class="confluenceTd">string</td>
-
-<td colspan="1" class="confluenceTd">The surname of the man</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">manNationality</td>
-
-<td colspan="1" class="confluenceTd">string</td>
-
-<td colspan="1" class="confluenceTd">The nationality of the man</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">womanName</td>
-
-<td colspan="1" class="confluenceTd">string</td>
-
-<td colspan="1" class="confluenceTd">The name of the woman</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">
+<td>
 
 no
 
@@ -2946,59 +2875,119 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">womanSurname</td>
+<td>manName</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">The surname of the woman</td>
+<td>The name of the man</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">womanNationality</td>
-
-<td colspan="1" class="confluenceTd">string</td>
-
-<td colspan="1" class="confluenceTd">The nationality of the woman</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>manSurname</td>
+
+<td>string</td>
+
+<td>The surname of the man</td>
+
+<td>no</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>manNationality</td>
+
+<td>string</td>
+
+<td>The nationality of the man</td>
+
+<td>no</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>womanName</td>
+
+<td>string</td>
+
+<td>The name of the woman</td>
+
+<td>no</td>
+
+<td>
+
+no
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>womanSurname</td>
+
+<td>string</td>
+
+<td>The surname of the woman</td>
+
+<td>no</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>womanNationality</td>
+
+<td>string</td>
+
+<td>The nationality of the woman</td>
+
+<td>no</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3008,31 +2997,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 age
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The age group of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3042,31 +3031,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 division
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The division of the couple (General/Professional)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3076,31 +3065,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 manMin
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the MIN of the man
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3110,31 +3099,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 womanMin
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the MIN of the woman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3152,37 +3141,37 @@ no
 
 This media type contains a couple.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -3192,19 +3181,19 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The couple Id.  
 The couple id has a prefix
@@ -3214,13 +3203,13 @@ The couple id has a prefix
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3230,31 +3219,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3264,31 +3253,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3298,31 +3287,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 age
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The age group of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3332,31 +3321,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 division
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The division of the couple (General/Professional)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3366,31 +3355,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 status
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The status of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3400,29 +3389,29 @@ yes
 
 <tr>
 
-<td colspan="1" class="confluenceTd">nationalReference</td>
+<td>nationalReference</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">The national reference</td>
+<td>The national reference</td>
 
-<td colspan="1" class="confluenceTd">(yes)</td>
+<td>(yes)</td>
 
-<td colspan="1" class="confluenceTd">yes</td>
+<td>yes</td>
 
 </tr>
 
 <tr>
 
-<td colspan="1" class="confluenceTd">retireOn</td>
+<td>retireOn</td>
 
-<td colspan="1" class="confluenceTd">date</td>
+<td>date</td>
 
-<td colspan="1" class="confluenceTd">The date where the couple retires or has retired</td>
+<td>The date where the couple retires or has retired</td>
 
-<td colspan="1" class="confluenceTd">(yes)</td>
+<td>(yes)</td>
 
-<td colspan="1" class="confluenceTd">
+<td>
 
 no
 
@@ -3432,65 +3421,65 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">wrlBLockedUntil</td>
+<td>wrlBLockedUntil</td>
 
-<td colspan="1" class="confluenceTd">date</td>
+<td>date</td>
 
-<td colspan="1" class="confluenceTd">
+<td>
 
 The date until the couple is blocked from participating  
 in World Ranking competitions due to transfer regulations
 
 </td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td colspan="1" class="confluenceTd">cupOrChampionshipBlockedUntil</td>
+<td>cupOrChampionshipBlockedUntil</td>
 
-<td colspan="1" class="confluenceTd">date</td>
+<td>date</td>
 
-<td colspan="1" class="confluenceTd">The date until the couple is blocked from participating  
+<td>The date until the couple is blocked from participating  
 in cup or championship competitions due to transfer regulations</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 man
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the MIN of the man
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3500,31 +3489,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 woman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the MIN of the woman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3534,31 +3523,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 customManName
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the name of the man where the man is not registered at the RLS
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3568,31 +3557,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 customWomanName
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 then name of the woman where the woman is not registered at the RLS
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -3640,37 +3629,37 @@ Separate the name and surname by a comma (,). Titles like Mr., Dr., etc. are all
 
 This media type contains a list of teams.
 
-<table class="wrapped confluenceTable">
+<table>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -3680,31 +3669,31 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The team Id.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3714,31 +3703,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the team
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3748,31 +3737,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the team
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3794,37 +3783,37 @@ no
 
 This media type contains a team.
 
-<table class="wrapped confluenceTable">
+<table>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -3834,31 +3823,31 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 integer
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The team Id.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -3868,33 +3857,33 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the team
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-no
+yes
 
 </td>
 
@@ -3902,31 +3891,195 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the team
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
+
+yes
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>status</td>
+
+<td>string</td>
+
+<td>The status of the team</td>
+
+<td>no</td>
+
+<td>yes</td>
+
+</tr>
+
+<tr>
+
+<td>division</td>
+
+<td>string</td>
+
+<td>The division of the team</td>
+
+<td>no</td>
+
+<td>yes</td>
+
+</tr>
+
+<tr>
+
+<td>members</td>
+
+<td>teamMembers</td>
+
+<td>The members in this team</td>
+
+<td>no</td>
+
+<td>yes</td>
+
+</tr>
+
+
+</tbody>
+
+</table>
+
+### Links
+
+[XML schema](http://services.worlddancesport.org/files/schema/1.0/wds-team.xsd)
+
+[XML example read](http://services.worlddancesport.org/files/xml/1.0/team.xml)
+
+
+## application/vnd.worlddancesport.teamMember
+
+This media type contains a team member.
+
+<table>
+
+<tbody>
+
+<tr>
+
+<th>
+
+Name
+
+</th>
+
+<th>
+
+Type
+
+</th>
+
+<th>
+
+Description
+
+</th>
+
+<th>
+
+Writable
+
+</th>
+
+<th>
+
+Createable
+
+</th>
+
+</tr>
+
+<tr>
+
+<td>
+
+id
+
+</td>
+
+<td>
+
+integer
+
+</td>
+
+<td>
+
+The person's MIN.
+
+</td>
+
+<td>
+
+no
+
+</td>
+
+<td>
+
+yes
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+name
+
+</td>
+
+<td>
+
+string
+
+</td>
+
+<td>
+
+The full name of the person
+
+</td>
+
+<td>
+
+no
+
+</td>
+
+<td>
 
 no
 
@@ -3936,15 +4089,63 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">status</td>
+<td>
 
-<td colspan="1" class="confluenceTd">string</td>
+nationality
 
-<td colspan="1" class="confluenceTd">The status of the team</td>
+</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>
 
-<td colspan="1" class="confluenceTd">no</td>
+string
+
+</td>
+
+<td>
+
+The nationality of the person
+
+</td>
+
+<td>
+
+no
+
+</td>
+
+<td>
+
+no
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>status</td>
+
+<td>string</td>
+
+<td>The status of the person</td>
+
+<td>no</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>expiresOn</td>
+
+<td>date</td>
+
+<td>When the person;s license expires</td>
+
+<td>no</td>
+
+<td>no</td>
 
 </tr>
 
@@ -3958,41 +4159,59 @@ no
 
 [XML example read](http://services.worlddancesport.org/files/xml/1.0/team.xml)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## application/vnd.worlddancesport.officials
 
 This media type contains a list of officials.
 
-<table class="wrapped confluenceTable">
+<table>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writeable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -4002,31 +4221,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The Id of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4036,31 +4255,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name and task of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4070,31 +4289,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4116,37 +4335,37 @@ no
 
 This media type contains an official.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -4156,31 +4375,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The Id of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4190,31 +4409,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name and surname of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4224,31 +4443,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4258,31 +4477,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 task
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The task of the official (Adjudicator/Chairman/Scrutiny/Invigilator)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -4292,31 +4511,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 letter
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The letter used to identify the adjudicator, it is not required for chairman
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -4326,31 +4545,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 min
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The member Id number of the official
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -4360,31 +4579,31 @@ yes
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 competitionId
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The id of the competition this official takes part at
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 yes
 
@@ -4408,37 +4627,37 @@ yes
 
 This media type contains a list of persons.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -4448,31 +4667,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The Id of the person (MIN)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4482,31 +4701,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the person
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4516,31 +4735,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the person
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4550,59 +4769,59 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">sex</td>
+<td>sex</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">The sex of the person</td>
+<td>The sex of the person</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">ageGroup</td>
-
-<td colspan="1" class="confluenceTd">string</td>
-
-<td colspan="1" class="confluenceTd">The age group of the person</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>ageGroup</td>
+
+<td>string</td>
+
+<td>The age group of the person</td>
+
+<td>no</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>
 
 activePartner
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the current active partner
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4612,31 +4831,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 activeCoupleId
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The Id of the couple this person is currently active in
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4646,31 +4865,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 activeCoupleAgeGroup
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The age group of the couple this person is currently active in
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4692,37 +4911,37 @@ no
 
 This media type contains a list of persons.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -4732,31 +4951,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The Id of the person (MIN)
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4766,31 +4985,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The name of the person
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4800,31 +5019,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 surname
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The surname of the person
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4834,31 +5053,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 title
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The title of the person
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4868,45 +5087,45 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">sex</td>
+<td>sex</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">The sex of the person (Male,Female or empty)</td>
+<td>The sex of the person (Male,Female or empty)</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country this person is competing for
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4916,31 +5135,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 nationality
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The nationality of this person
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4950,31 +5169,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 ageGroup
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The age group this person is part of
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -4984,29 +5203,29 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">nationalReference</td>
+<td>nationalReference</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">The national reference</td>
+<td>The national reference</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td colspan="1" class="confluenceTd">licenses</td>
+<td>licenses</td>
 
-<td colspan="1" class="confluenceTd">license</td>
+<td>license</td>
 
-<td colspan="1" class="confluenceTd">The licenses of this person.</td>
+<td>The licenses of this person.</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
@@ -5022,111 +5241,111 @@ no
 
 ### License
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">Name</th>
+<th>Name</th>
 
-<th class="confluenceTh">Type</th>
+<th>Type</th>
 
-<th class="confluenceTh">Description</th>
+<th>Description</th>
 
-<th class="confluenceTh">Writable</th>
+<th>Writable</th>
 
-<th class="confluenceTh">Creatable</th>
+<th>Creatable</th>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">type</td>
+<td>type</td>
 
-<td class="confluenceTd">string</td>
+<td>string</td>
 
-<td class="confluenceTd">
+<td>
 
 The type of license
 
 </td>
 
-<td class="confluenceTd">no</td>
+<td>no</td>
 
-<td class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td class="confluenceTd">status</td>
-
-<td class="confluenceTd">string</td>
-
-<td class="confluenceTd">The status of the license</td>
-
-<td class="confluenceTd">(yes)</td>
-
-<td class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td class="confluenceTd">division</td>
+<td>status</td>
 
-<td class="confluenceTd">string</td>
+<td>string</td>
 
-<td class="confluenceTd">The division of the license</td>
+<td>The status of the license</td>
 
-<td class="confluenceTd">(yes)</td>
+<td>(yes)</td>
 
-<td class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">expiresOn</td>
-
-<td colspan="1" class="confluenceTd">date</td>
-
-<td colspan="1" class="confluenceTd">The date this license expires or has expired</td>
-
-<td colspan="1" class="confluenceTd">(yes)</td>
-
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td colspan="1" class="confluenceTd">wrlBLockedUntil</td>
+<td>division</td>
 
-<td colspan="1" class="confluenceTd">date</td>
+<td>string</td>
 
-<td colspan="1" class="confluenceTd">The date until the person is blocked from participating  
+<td>The division of the license</td>
+
+<td>(yes)</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>expiresOn</td>
+
+<td>date</td>
+
+<td>The date this license expires or has expired</td>
+
+<td>(yes)</td>
+
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>wrlBLockedUntil</td>
+
+<td>date</td>
+
+<td>The date until the person is blocked from participating  
 in World Ranking competitions due to transfer regulations</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td colspan="1" class="confluenceTd">cupOrChampionshipBlockedUntil</td>
+<td>cupOrChampionshipBlockedUntil</td>
 
-<td colspan="1" class="confluenceTd">date</td>
+<td>date</td>
 
-<td colspan="1" class="confluenceTd">The date until the person is blocked from participating  
+<td>The date until the person is blocked from participating  
 in Cup or Championship competitions due to transfer regulations</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
@@ -5138,37 +5357,37 @@ in Cup or Championship competitions due to transfer regulations</td>
 
 This media type contains the world ranking list.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Creatable
 
@@ -5178,31 +5397,31 @@ Creatable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 name
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The full name of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -5212,31 +5431,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 country
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The country of the couple
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -5246,31 +5465,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 rank
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The rank
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -5280,31 +5499,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 points
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 points
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -5314,43 +5533,43 @@ no
 
 <tr>
 
-<td colspan="1" class="confluenceTd">manMin</td>
+<td>manMin</td>
 
-<td colspan="1" class="confluenceTd">int</td>
+<td>int</td>
 
-<td colspan="1" class="confluenceTd">MIN of man</td>
+<td>MIN of man</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
-
-</tr>
-
-<tr>
-
-<td colspan="1" class="confluenceTd">womanMin</td>
-
-<td colspan="1" class="confluenceTd">int</td>
-
-<td colspan="1" class="confluenceTd">MIN of man</td>
-
-<td colspan="1" class="confluenceTd">no</td>
-
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
 </tr>
 
 <tr>
 
-<td colspan="1" class="confluenceTd">coupleId</td>
+<td>womanMin</td>
 
-<td colspan="1" class="confluenceTd">string</td>
+<td>int</td>
 
-<td colspan="1" class="confluenceTd">RLS-Id of couple</td>
+<td>MIN of man</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
 
-<td colspan="1" class="confluenceTd">no</td>
+<td>no</td>
+
+</tr>
+
+<tr>
+
+<td>coupleId</td>
+
+<td>string</td>
+
+<td>RLS-Id of couple</td>
+
+<td>no</td>
+
+<td>no</td>
 
 </tr>
 
@@ -5368,37 +5587,37 @@ no
 
 This media type contains information about an executed REST request.
 
-<table class="wrapped confluenceTable"><colgroup><col><col><col><col><col></colgroup>
+<table><colgroup><col><col><col><col><col></colgroup>
 
 <tbody>
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Name
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Type
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Writable
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Createable
 
@@ -5408,31 +5627,31 @@ Createable
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 code
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The HTTP status code
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -5442,31 +5661,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 message
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 Detail about the success of failure
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
@@ -5476,31 +5695,31 @@ no
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 id
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 int or string
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 the id of a newly created resource
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 no
 
