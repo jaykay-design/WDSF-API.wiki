@@ -30,13 +30,13 @@ To filter a list, query parameters can be appended to the requested URL. All fil
 
 Example:
 
-<table class="wysiwyg-macro" data-macro-name="code" data-macro-id="24b7fc31-de0e-4215-80a1-2a991c897038" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e2NvZGV9&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+<table >
 
 <tbody>
 
 <tr>
 
-<td class="wysiwyg-macro-body">
+<td>
 
 <pre>GET /api/1/competition?from=2011-10-1&to-2011-10-31</pre>
 
@@ -67,13 +67,13 @@ This header declares the type of content being sent to the service. This can be:
 *   'application/worlddancesport.org.[<span class="confluence-link">media-type]</span>+json'  
     for JSON data
 
-    <table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="094f485d-b029-4900-b261-20ec7fbfae51" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+    <table>
 
     <tbody>
 
     <tr>
 
-    <td class="wysiwyg-macro-body">
+    <td>
 
     <pre>Content-Type: application/vnd.worlddancesport.competition+xml</pre>
 
@@ -94,13 +94,13 @@ Defines if the content being sent is compressed. It can be :
 *   'gzip' for GZip compressed content
 *   'deflate' for deflated content
 
-<table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="ecd5b358-4cec-4c8d-ae48-751aaeba9703" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+<table>
 
 <tbody>
 
 <tr>
 
-<td class="wysiwyg-macro-body">
+<td>
 
 <pre>Content-Encoding: gzip</pre>
 
@@ -121,13 +121,13 @@ This defines in what form the requested content shall be delivered. Supported ty
 *   'application/xml' for XML content
 *   'application/json' for JSON content
 
-    <table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="ae563011-f113-46ce-81a1-47e6c9b86fab" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+    <table>
 
     <tbody>
 
     <tr>
 
-    <td class="wysiwyg-macro-body">
+    <td>
 
     <pre>Accept: application/xml</pre>
 
@@ -148,13 +148,13 @@ This defines in what form a requested content shall be encoded. Supported encodi
 *   'gzip' for GZip compressed content
 *   'deflate' for deflated content
 
-    <table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="5aa66dc3-e108-4583-a1ed-9b0922b82837" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+    <table>
 
     <tbody>
 
     <tr>
 
-    <td class="wysiwyg-macro-body">
+    <td>
 
     <pre>Accept-Encoding: gzip</pre>
 
@@ -172,13 +172,13 @@ This defines in what form a requested content shall be encoded. Supported encodi
 
 The length of the content of a POST or PUT request (see [RFC2616](http://www.w3.org/Protocols/rfc2616/rfc2616-sec14.html))
 
-<table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="08981f96-3e30-4140-aac1-24068c3dc221" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+<table>
 
 <tbody>
 
 <tr>
 
-<td class="wysiwyg-macro-body">
+<td>
 
 <pre>Content-Length: 13432</pre>
 
@@ -194,13 +194,13 @@ The length of the content of a POST or PUT request (see [RFC2616](http://www.w3.
 
 Sends the authorization information to the API see [Authentication](/wiki/spaces/PUB/pages/491733/Authentication).
 
-<table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="032c60a1-675f-4e5f-9fc7-614b827b7541" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+<table>
 
 <tbody>
 
 <tr>
 
-<td class="wysiwyg-macro-body">
+<td>
 
 <pre>Authorization: Basic bm2ua45qgc6ba==</pre>
 
@@ -223,13 +223,13 @@ This header declares the type of content being sent from the service. This can b
 *   'application/worlddancesport.[m<span class="confluence-link">edia-type</span>]+json'  
     for JSON data
 
-<table class="wysiwyg-macro" data-macro-name="noformat" data-macro-id="75ce1753-3c76-44aa-a357-35b39d1e72a3" data-macro-schema-version="1" style="background-image: url(https://worlddancesport.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro-heading?definition=e25vZm9ybWF0fQ&amp;locale=en_US&amp;version=2); background-repeat: no-repeat;" data-macro-body-type="PLAIN_TEXT">
+<table>
 
 <tbody>
 
 <tr>
 
-<td class="wysiwyg-macro-body">
+<td>
 
 <pre> Content-Type: application/vnd.worlddancesport.competition+xml</pre>
 
@@ -256,19 +256,19 @@ If a service request was successful the service will respond with:
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Status code
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Response content
 
@@ -278,21 +278,21 @@ Response content
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 200 OK
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The request was successful
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-The requested resource or a confirmation [/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692)
+The requested resource or a confirmation [message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus)
 
 </td>
 
@@ -300,21 +300,21 @@ The requested resource or a confirmation [/wiki/spaces/itwg/pages/491692](/wiki/
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 201 Created
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The resource was stored successfully
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-[/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692) about the added resource
+[message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus) about the added resource
 
 </td>
 
@@ -322,21 +322,21 @@ The resource was stored successfully
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 202 Accepted
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The resource was updated successfully
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-[/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692) about the updated resource
+[message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus) about the updated resource
 
 </td>
 
@@ -354,19 +354,19 @@ Should a request have failed one of the following HTTP status codes will be retu
 
 <tr>
 
-<th class="confluenceTh">
+<th>
 
 Status code
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Description
 
 </th>
 
-<th class="confluenceTh">
+<th>
 
 Response content
 
@@ -376,19 +376,19 @@ Response content
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 401 Unauthorized
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The authorization failed or is missing
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 none
 
@@ -398,21 +398,21 @@ none
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 403 Forbidden
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 Access to this resource is forbidden.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-Error [/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus)
 
 </td>
 
@@ -420,21 +420,21 @@ Error [/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692)
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 404 Not Found
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The requested resource does not exist.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-Error [/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus)
 
 </td>
 
@@ -442,21 +442,21 @@ Error [/wiki/spaces/itwg/pages/491692](/wiki/spaces/itwg/pages/491692)
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 409 Conflict
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The resource could not be added/updated because of a conflict.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-Error [message](#)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus)
 
 </td>
 
@@ -464,21 +464,21 @@ Error [message](#)
 
 <tr>
 
-<td class="confluenceTd">
+<td>
 
 415 Unsupported Media Type
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
 The 'Content-Type' or 'Accept' header is missing or not supported.
 
 </td>
 
-<td class="confluenceTd">
+<td>
 
-Error [message](#)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/_new#applicationvndworlddancesportstatus)
 
 </td>
 
