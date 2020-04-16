@@ -2,11 +2,11 @@ The following subsections show the intended use of the service in real life exam
 
 ## Usage examples
 
-Guidelines on how to use the API during [registration](#) and [competition](#) can be found bellow.
+Guidelines on how to use the API during [registration](https://github.com/jaykay-design/WDSF-API/wiki/Registration-example) and [competition](https://github.com/jaykay-design/WDSF-API/wiki/Competition-example) can be found bellow.
 
 ## API client library
 
-If you want to use the WDSF API in your software you can also use our .NET [API Client](#).
+If you want to use the WDSF API in your software you can also use our .NET [API Client](https://github.com/jaykay-design/WDSF-API/wiki/API-Client).
 
 ## PHP example
 
