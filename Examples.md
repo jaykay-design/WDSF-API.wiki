@@ -10,7 +10,7 @@ If you want to use the WDSF API in your software you can also use our .NET [API 
 
 ## PHP example
 
-[This code](#) shows how to query person and couple information from the WDSF API.
+[This code](https://github.com/jaykay-design/WDSF-API/blob/master/PHP/min.php) shows how to query person and couple information from the WDSF API.
 
 
 This script was provided by Stéphane Cervetti ([cadmdanse@free.fr](mailto:cadmdanse@free.fr)) from [CADM](http://www.cadmdanse.fr).
