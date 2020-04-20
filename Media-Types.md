@@ -3877,7 +3877,7 @@ The full name of the team
 
 <td>
 
-no
+yes (NMB only)
 
 </td>
 
@@ -3911,7 +3911,7 @@ The country of the team
 
 <td>
 
-no
+yes (NMB only)
 
 </td>
 
@@ -3931,7 +3931,7 @@ yes
 
 <td>The status of the team</td>
 
-<td>no</td>
+<td>yes (NMB only)</td>
 
 <td>yes</td>
 
