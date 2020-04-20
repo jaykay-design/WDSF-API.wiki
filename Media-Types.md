@@ -3911,7 +3911,7 @@ The country of the team
 
 <td>
 
-yes (NMB only)
+no
 
 </td>
 
@@ -3947,7 +3947,7 @@ yes
 
 <td>no</td>
 
-<td>yes</td>
+<td>yes (NMB only)</td>
 
 </tr>
 
@@ -3959,7 +3959,7 @@ yes
 
 <td>The members in this team</td>
 
-<td>no</td>
+<td>yes (NMB only)</td>
 
 <td>yes</td>
 
