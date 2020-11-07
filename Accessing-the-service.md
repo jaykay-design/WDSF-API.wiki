@@ -58,6 +58,8 @@ All content being sent or received must be UTF-8 encoded.
 
 All dates used are GMT and formatted as YYYY-MM-DDThh:mm:ss.
 
+Decimal numbers use a dot (.) to separate the integer from the fraction part. 
+
 # Request headers
 
 ## Content-Type
