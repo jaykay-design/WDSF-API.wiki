@@ -2427,7 +2427,7 @@ decimal
 
 <td>
 
-The score for Technical Quality
+The score for Technical Quality or the combined score for Technical Quality and Partnering Skill in group dances
 
 </td>
 
@@ -2461,7 +2461,7 @@ decimal
 
 <td>
 
-The score for Movement to music
+The score for Movement to music or the combined score for Movement to music and Choreography and Presentation in group dances
 
 </td>
 
