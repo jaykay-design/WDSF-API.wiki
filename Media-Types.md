@@ -563,83 +563,6 @@ In case of a reduction it is the official id of the chairman.</td>
 <td>yes</td>
 </tr></tbody></table>
 
-### Trivium score
-
-
-
-<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
-<tr>
-<td>adjudicator</td>
-<td>int</td>
-<td>The competition official id of the adjudicator who has given this score.</td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-<tr>
-<td>mode</td>
-<td>string</td>
-<td>Allowed are Seed, RoundRobin, Top4, Top8</td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-<tr>
-<td>branch</td>
-<td>decimal</td>
-<td>In TopX mode: Which branch in the final bracket these scores have been given.
-
-In RoundRobin mode: In which place in the group have these scores been given</td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-<tr>
-<td>subround</td>
-<td>int</td>
-<td>Which round</td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-<tr>
-<td></td>
-<td>int</td>
-<td></td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-<tr>
-<td></td>
-<td>int</td>
-<td></td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-<tr>
-<td></td>
-<td>int</td>
-<td></td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-
-<tr>
-<td></td>
-<td>int</td>
-<td></td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-
-
-
-</tbody></table>
-
-
 ### On-Scale score (Version 2.0/2.1/3.0)
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
@@ -686,6 +609,176 @@ In case of a reduction it is the official id of the chairman.</td>
 <td>yes</td>
 <td>yes</td>
 </tr></tbody></table>
+
+### Trivium score
+
+The fader values must always be zero or greater. This means that a positive fader value belongs to participant 2 (red) and negative values belog to participant 1 (blue) and must be multiplied by -1.
+
+The "name" property on the "round" element (see above) indicates:
+* in TopX mode: on what level of the bracket these scores have been given. 1 would be the final, 2 would be the semi-final, etc. (TODO: define consolations, i.e. 3rd place,etc.)
+* in RoundRobin mode: what group this score has been given in.
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>mode</td>
+<td>string</td>
+<td>Allowed are Seed, RoundRobin, Top4, Top8</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>branch</td>
+<td>decimal</td>
+<td>In TopX mode: Which branch in the final bracket these scores have been given.
+
+In RoundRobin mode: In which place in the group have these scores been given</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>subround</td>
+<td>int</td>
+<td>Which round</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>technique</td>
+<td>int</td>
+<td>Technique - Fader 1</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>variety</td>
+<td>int</td>
+<td>Variety- Fader 2</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>performativity</td>
+<td>int</td>
+<td>Performativity- Fader 3</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>musicality</td>
+<td>int</td>
+<td>Musicality- Fader 4</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>creativity</td>
+<td>int</td>
+<td>Creativity- Fader 5</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>personality</td>
+<td>int</td>
+<td>Personality- Fader 6</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+
+<tr>
+<td>crash1</td>
+<td>int</td>
+<td>Crash 1</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>crash2</td>
+<td>int</td>
+<td>Crash 2</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>crash3</td>
+<td>int</td>
+<td>Crash 3</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>misbehaviour</td>
+<td>int</td>
+<td>Misbehaviour</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>repeat</td>
+<td>int</td>
+<td>Repeat</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>bite</td>
+<td>int</td>
+<td>Bite</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>spontaneity</td>
+<td>int</td>
+<td>Spontaneity</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>confidence</td>
+<td>int</td>
+<td>Confidence</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>execution</td>
+<td>int</td>
+<td>Execution</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>form</td>
+<td>int</td>
+<td>Form</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+</tbody></table>
 
 ### Links
 
