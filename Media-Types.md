@@ -4,7 +4,7 @@
    * [Competitions](#applicationvndworlddancesportcompetitions)
    * [Competition](#applicationvndworlddancesportcompetition)
    * [Participants](#applicationvndworlddancesportparticipants)
-   * [Participant](#applicationvndworlddancesportparticipant)
+   * [Participant](#applicationvndworlddancesportparticipantcoupleteamsingle)
       * [Marks](#marks-score)
       * [Skating Final](#final-score)
       * [OnScale](#on-scale-score)
