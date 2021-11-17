@@ -11,7 +11,7 @@
       * [OnScale IDO](#on-scale-ido-score)
       * [OnScale v2-3](#on-scale-score-version-202130)
       * [Trivium](#trivium-score)
-   * [Batch Result Upload](#application-vnd-worlddancesport-result)
+   * [Batch Result Upload](#applicationvndworlddancesportresult)
    * [Couples](#applicationvndworlddancesportcouples)
    * [Couples export](#applicationvndworlddancesportcouplesexport)
    * [Couple](#applicationvndworlddancesportcouple)
