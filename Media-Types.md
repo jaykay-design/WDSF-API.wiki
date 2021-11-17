@@ -11,6 +11,7 @@
       * [OnScale IDO](#on-scale-ido-score)
       * [OnScale v2-3](#on-scale-score-version-202130)
       * [Trivium](#trivium-score)
+   * [Batch Result Upload](#application-vnd-worlddancesport-result)
    * [Couples](#applicationvndworlddancesportcouples)
    * [Couples export](#applicationvndworlddancesportcouplesexport)
    * [Couple](#applicationvndworlddancesportcouple)
@@ -795,6 +796,45 @@ In RoundRobin mode: In which place in the group have these scores been given</td
 [XML write example for results](http://services.worlddancesport.org/files/xml/1.0/participantResultsUpdateSmall.xml) (marks for couple that has completed round 1 only)
 
 [XML write example for results (on scale)](http://services.worlddancesport.org/files/xml/1.0/participantResultsUpdateOnScale.xml) (star rule for round 1 and redance, normal marks for round 2 to 5, on scale results for final)
+
+## application/vnd.worlddancesport.result
+
+With this media type a set of results for existing participants of a competition can be uploaded in one request. This media type can only be written.
+
+If the results have been updated successfully an OK status reponse will be returned. In any other case a Conflict status response will be returned where each line in the message will indicate the status of each participant's result update. This means that a Conflict status message may contain successful and failed updates.
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Createable</th></tr>
+<tr>
+<td>id</td>
+<td>integer</td>
+<td>The participant Id.</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>string</td>
+<td>The rank of the participant</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>rounds</td>
+<td>list of rounds</td>
+<td>The results for this participant (same as in application/vnd.worlddancesport.participant.[couple|team|single])</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+</table>
+
+### Links
+
+[XML Schema](http://services.worlddancesport.org/files/schema/1.0/wds-result.xsd)
+
+[XML example](http://services.worlddancesport.org/files/xml/1.0/result.xml)
+
+[JSON example](http://services.worlddancesport.org/files/json/1.0/result.json)
+
 
 ## application/vnd.worlddancesport.couples
 
