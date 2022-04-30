@@ -11,6 +11,7 @@
       * [OnScale IDO](#on-scale-ido-score)
       * [OnScale v2-3](#on-scale-score-version-202130)
       * [Trivium](#trivium-score)
+      * [ThreeFold](#threefold-score)
    * [Batch Result Upload](#applicationvndworlddancesportresult)
    * [Couples](#applicationvndworlddancesportcouples)
    * [Couples export](#applicationvndworlddancesportcouplesexport)
@@ -780,6 +781,88 @@ In RoundRobin mode: In which place in the group have these scores been given</td
 </tr>
 
 </tbody></table>
+
+
+### Threefold score
+
+Percent values are converted to integer, where 100% is 100;
+The "name" property on the "round" element (see above) indicates:
+* in TopX mode: on what level of the bracket these scores have been given. 1 would be the final, 2 would be the semi-final, etc. (TODO: define consolations, i.e. 3rd place,etc.)
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>mode</td>
+<td>string</td>
+<td>Allowed are Preliminary, Top8, Top16, Top32, SemiFinal, ThirPlace, Final</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>branch</td>
+<td>decimal</td>
+<td>In TopX mode: Which branch in the final bracket these scores have been given.
+
+In RoundRobin mode: In which place in the group have these scores been given</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>subround</td>
+<td>int</td>
+<td>Which round</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>physical</td>
+<td>int</td>
+<td>Physical</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>interpretation</td>
+<td>int</td>
+<td>Interpretation</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>performativity</td>
+<td>int</td>
+<td>Performativity- Fader 3</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>musicality</td>
+<td>int</td>
+<td>Musicality- Fader 4</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>artistic</td>
+<td>int</td>
+<td>Artistic</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+</tbody></table>
+
 
 ### Links
 
