@@ -840,20 +840,6 @@ In RoundRobin mode: In which place in the group have these scores been given</td
 <td>yes</td>
 </tr>
 <tr>
-<td>performativity</td>
-<td>int</td>
-<td>Performativity- Fader 3</td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-<tr>
-<td>musicality</td>
-<td>int</td>
-<td>Musicality- Fader 4</td>
-<td>yes</td>
-<td>yes</td>
-</tr>
-<tr>
 <td>artistic</td>
 <td>int</td>
 <td>Artistic</td>
