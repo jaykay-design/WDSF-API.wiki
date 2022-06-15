@@ -620,6 +620,10 @@ The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
 * in RoundRobin mode: what group this score has been given in.
 
+See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
+
+See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20TopX.png) how Round/Branch/SubRound tie together the scores of TopX scores.
+
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
 <td>adjudicator</td>
@@ -788,6 +792,11 @@ In RoundRobin mode: In which place in the group have these scores been given</td
 Percent values are converted to integer, where 100% is 100;
 The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
+* in RoundRobin mode: what group this score has been given in.
+
+See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
+
+See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20TopX.png) how Round/Branch/SubRound tie together the scores of TopX scores.
 
 
 
