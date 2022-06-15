@@ -617,7 +617,7 @@ In case of a reduction it is the official id of the chairman.</td>
 The fader values must always be zero or greater. This means that a positive fader value belongs to participant 2 (red) and negative values belog to participant 1 (blue) and must be multiplied by -1.
 
 The "name" property on the "round" element (see above) indicates:
-* in TopX mode: on what level of the bracket these scores have been given. 1 would be the final, 2 would be the semi-final, etc. (TODO: define consolations, i.e. 3rd place,etc.)
+* in TopX mode: on what level of the bracket these scores have been given.
 * in RoundRobin mode: what group this score has been given in.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
@@ -787,7 +787,9 @@ In RoundRobin mode: In which place in the group have these scores been given</td
 
 Percent values are converted to integer, where 100% is 100;
 The "name" property on the "round" element (see above) indicates:
-* in TopX mode: on what level of the bracket these scores have been given. 1 would be the final, 2 would be the semi-final, etc. (TODO: define consolations, i.e. 3rd place,etc.)
+* in TopX mode: on what level of the bracket these scores have been given.
+
+
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
