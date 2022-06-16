@@ -12,6 +12,7 @@
       * [OnScale v2-3](#on-scale-score-version-202130)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
+      * [BreakingSeed](#breakingseed-score)
    * [Batch Result Upload](#applicationvndworlddancesportresult)
    * [Couples](#applicationvndworlddancesportcouples)
    * [Couples export](#applicationvndworlddancesportcouplesexport)
@@ -865,6 +866,28 @@ In Preliminary mode: In which battle have these scores been given
 <td>artistic</td>
 <td>int</td>
 <td>Artistic</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+</tbody></table>
+
+
+### BreakingSeed score
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>score</td>
+<td>int</td>
+<td>The score given by the judge</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
