@@ -619,6 +619,7 @@ The fader values must always be zero or greater. This means that a positive fade
 The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
 * in RoundRobin mode: what group this score has been given in.
+* in Preliminary mode: on what level of the bracket these scores have been given.
 
 See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
 
@@ -636,7 +637,7 @@ See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/As
 <tr>
 <td>mode</td>
 <td>string</td>
-<td>Allowed are Seed, RoundRobin, Top4, Top8</td>
+<td>Allowed are Preliminary, RoundRobin, TopX</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -646,7 +647,12 @@ See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/As
 <td>decimal</td>
 <td>In TopX mode: Which branch in the final bracket these scores have been given.
 
-In RoundRobin mode: In which place in the group have these scores been given</td>
+In RoundRobin mode: In which place in the group have these scores been given
+
+In Preliminary mode: In which battle these scores have been given
+</td>
+
+
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -793,6 +799,7 @@ Percent values are converted to integer, where 100% is 100;
 The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
 * in RoundRobin mode: what group this score has been given in.
+* in Preliminary mode: on what level of the bracket these scores have been given.
 
 See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
 
@@ -812,7 +819,7 @@ See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/As
 <tr>
 <td>mode</td>
 <td>string</td>
-<td>Allowed are Preliminary, Top8, Top16, Top32, SemiFinal, ThirPlace, Final</td>
+<td>Allowed are Preliminary, RoundRobin, TopX</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -822,7 +829,11 @@ See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/As
 <td>decimal</td>
 <td>In TopX mode: Which branch in the final bracket these scores have been given.
 
-In RoundRobin mode: In which place in the group have these scores been given</td>
+In RoundRobin mode: In which place in the group have these scores been given
+
+In Preliminary mode: In which battle have these scores been given
+
+</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
