@@ -420,7 +420,7 @@ This attribute only applies when OnScale3 scores are used and is false/ignored w
 
 
 
-The score type depends on the judging system used for this round. Currently 3 judging modes are available:
+The score type depends on the judging system used for this round. See below all suported types:
 
 ### Marks score
 
