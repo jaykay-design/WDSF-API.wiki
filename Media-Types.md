@@ -1432,7 +1432,7 @@ This media type contains an official.
 <tr>
 <td>task</td>
 <td>string</td>
-<td>The task of the official (Adjudicator/Chairman/Scrutiny/Invigilator)</td>
+<td>The task of the official (Adjudicator/Chairman/Scrutiny/Invigilator/HeadJudge/DJ)</td>
 <td>no</td>
 <td>yes</td>
 </tr>
