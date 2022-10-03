@@ -667,6 +667,15 @@ In Preliminary mode: In which battle these scores have been given
 </tr>
 
 <tr>
+<td>isred</td>
+<td>boolean</td>
+<td>Is this athlete red or blue (true for red)</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+
+<tr>
 <td>technique</td>
 <td>int</td>
 <td>Technique - Fader 1</td>
@@ -843,6 +852,15 @@ In Preliminary mode: In which battle have these scores been given
 <td>subround</td>
 <td>int</td>
 <td>Which round</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+
+<tr>
+<td>isred</td>
+<td>boolean</td>
+<td>Is this athlete red or blue (true for red)</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
