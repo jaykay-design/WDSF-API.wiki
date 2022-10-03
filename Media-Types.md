@@ -723,7 +723,7 @@ In Preliminary mode: In which battle these scores have been given
 <tr>
 <td>crash1</td>
 <td>int</td>
-<td>Crash 1</td>
+<td>Slip</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -731,7 +731,7 @@ In Preliminary mode: In which battle these scores have been given
 <tr>
 <td>crash2</td>
 <td>int</td>
-<td>Crash 2</td>
+<td>Crash</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -739,7 +739,7 @@ In Preliminary mode: In which battle these scores have been given
 <tr>
 <td>crash3</td>
 <td>int</td>
-<td>Crash 3</td>
+<td>Whipeout</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
