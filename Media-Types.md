@@ -622,6 +622,10 @@ The "name" property on the "round" element (see above) indicates:
 * in RoundRobin mode: what group this score has been given in.
 * in Preliminary mode: on what level of the bracket these scores have been given.
 
+Valid round names are either numeric or:
+* PreQ1, PreQ2, PreQ3, PreQ4: For preliminary rounds
+* A, B, C, D: For RoundRobin rounds
+
 See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
 
 See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20TopX.png) how Round/Branch/SubRound tie together the scores of TopX scores.
@@ -811,6 +815,10 @@ The "name" property on the "round" element (see above) indicates:
 * in RoundRobin mode: what group this score has been given in.
 * in Preliminary mode: on what level of the bracket these scores have been given.
 
+Valid round names are either numeric or:
+* PreQ1, PreQ2, PreQ3, PreQ4: For preliminary rounds
+* A, B, C, D: For RoundRobin rounds
+
 See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
 
 See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20TopX.png) how Round/Branch/SubRound tie together the scores of TopX scores.
@@ -892,6 +900,9 @@ In Preliminary mode: In which battle have these scores been given
 
 
 ### BreakingSeed score
+
+Valid round names are either numeric or:
+* PreSeed
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
