@@ -370,7 +370,8 @@ The "round" type has the following properties:
 <td>name</td>
 <td>string</td>
 <td>The name of the round.  
-Valid values are : 1,R,2,3,4,5,6,7,8,9 and F</td>
+In Standard/Latin valid values are : 1,R,2,3,4,5,6,7,8,9 and F
+For Breaking, please see Trivium, Threefold and BreakingSeed types</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
