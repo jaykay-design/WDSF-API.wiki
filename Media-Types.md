@@ -24,7 +24,7 @@
    * [Official](#applicationvndworlddancesportofficial)
    * [Persons](#applicationvndworlddancesportpersons)
    * [Person](#applicationvndworlddancesportperson)
-   * [Ranking Couples](#applicationvndworlddancesportrankingcouples)
+   * [Ranking Couples](#applicationvndworlddancesportranking)
    * [Ranking Teams](#applicationvndworlddancesportrankingteams)
    * [Ranking Singles](#applicationvndworlddancesportrankingsingles)
    * [Status](#applicationvndworlddancesportstatus)
@@ -1836,7 +1836,7 @@ This media type contains the world ranking list for singles.
 <tr>
 <td>id</td>
 <td>int</td>
-<td>MIN of the persontd>
+<td>MIN of the person<td>
 <td>no</td>
 <td>no</td>
 </tr>
