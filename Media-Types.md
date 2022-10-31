@@ -24,7 +24,9 @@
    * [Official](#applicationvndworlddancesportofficial)
    * [Persons](#applicationvndworlddancesportpersons)
    * [Person](#applicationvndworlddancesportperson)
-   * [Ranking](#applicationvndworlddancesportranking)
+   * [Ranking Couples](#applicationvndworlddancesportrankingcouples)
+   * [Ranking Teams](#applicationvndworlddancesportrankingteams)
+   * [Ranking Singles](#applicationvndworlddancesportrankingsingles)
    * [Status](#applicationvndworlddancesportstatus)
 
 # General
@@ -1755,6 +1757,90 @@ This media type contains the world ranking list.
 [XML Schema](http://services.worlddancesport.org/files/schema/1.0/wds-ranking.xsd)
 
 [XML example](http://services.worlddancesport.org/files/xml/1.0/ranking.xml)
+
+## application/vnd.worlddancesport.ranking.teams
+
+This media type contains the world ranking list.
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>name</td>
+<td>string</td>
+<td>The full name of the team</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>country</td>
+<td>string</td>
+<td>The country of the team</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>int</td>
+<td>The rank</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>points</td>
+<td>int</td>
+<td>points</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>id</td>
+<td>int</td>
+<td>ID of the team<td>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody></table>
+
+## application/vnd.worlddancesport.ranking.singles
+
+This media type contains the world ranking list for singles.
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>name</td>
+<td>string</td>
+<td>The full name of the person</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>country</td>
+<td>string</td>
+<td>The country of the team</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>int</td>
+<td>The rank</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>points</td>
+<td>int</td>
+<td>points</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>id</td>
+<td>int</td>
+<td>MIN of the persontd>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody></table>
 
 ## application/vnd.worlddancesport.status
 
