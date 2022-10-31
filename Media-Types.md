@@ -1794,7 +1794,7 @@ This media type contains the world ranking list.
 <tr>
 <td>id</td>
 <td>int</td>
-<td>ID of the team<td>
+<td>ID of the team</td>
 <td>no</td>
 <td>no</td>
 </tr>
@@ -1836,7 +1836,7 @@ This media type contains the world ranking list for singles.
 <tr>
 <td>id</td>
 <td>int</td>
-<td>MIN of the person<td>
+<td>MIN of the person</td>
 <td>no</td>
 <td>no</td>
 </tr>
