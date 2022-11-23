@@ -918,9 +918,9 @@ Valid round names are either numeric or:
 </tr>
 
 <tr>
-<td>score</td>
+<td>rank</td>
 <td>int</td>
-<td>The score given by the judge</td>
+<td>The rank given by the judge</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
