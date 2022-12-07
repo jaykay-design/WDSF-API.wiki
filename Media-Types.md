@@ -23,6 +23,7 @@
    * [Officials](#applicationvndworlddancesportofficials)
    * [Official](#applicationvndworlddancesportofficial)
    * [Persons](#applicationvndworlddancesportpersons)
+   * [Persons export](#applicationvndworlddancesportpersonsexport)
    * [Person](#applicationvndworlddancesportperson)
    * [Ranking Couples](#applicationvndworlddancesportranking)
    * [Ranking Teams](#applicationvndworlddancesportrankingteams)
@@ -1566,6 +1567,61 @@ This media type contains a list of persons.
 [XML Schema](http://services.worlddancesport.org/files/schema/1.0/wds-person.xsd)
 
 [XML read example](http://services.worlddancesport.org/files/xml/1.0/persons.xml)
+
+## application/vnd.worlddancesport.persons.export
+
+This media type contains a list of all active persons. It is designed to use the persons list in locations without access to the WDSF API.
+
+<table><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Createable</th></tr>
+<tr>
+<td>min</td>
+<td>integer</td>
+<td>The MIN of the person</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>name</td>
+<td>string</td>
+<td>The name of the person</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>surname</td>
+<td>string</td>
+<td>The surname of the person</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>nicknam</td>
+<td>string</td>
+<td>The nickname of the person (if available)</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>country</td>
+<td>string</td>
+<td>The country of the person</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>age</td>
+<td>string</td>
+<td>The age group of the person</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>sex</td>
+<td>integer</td>
+<td>the sex of the person</td>
+<td>no</td>
+<td>no</td>
+</tr></tbody></table>
 
 ## application/vnd.worlddancesport.person
 
