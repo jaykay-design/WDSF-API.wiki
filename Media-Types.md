@@ -12,6 +12,7 @@
       * [OnScale v2-3](#on-scale-score-version-202130)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
+      * [WdsfBreaking](#wdsf-breaking-score)
       * [BreakingSeed](#breakingseed-score)
    * [Batch Result Upload](#applicationvndworlddancesportresult)
    * [Couples](#applicationvndworlddancesportcouples)
@@ -375,7 +376,7 @@ The "round" type has the following properties:
 <td>The name of the round.  
 In Standard/Latin valid values are : 1,R,2,3,4,5,6,7,8,9 and F
 
-For Breaking, please see Trivium, Threefold and BreakingSeed types</td>
+For Breaking, please see Trivium, Threefold, WDSF Breaking and BreakingSeed types</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -812,6 +813,118 @@ In Preliminary mode: In which battle these scores have been given
 </tbody></table>
 
 
+### WDSF Breaking score
+
+Percent values are converted to integer, where 100% is 100;
+The "name" property on the "round" element (see above) indicates:
+* in TopX mode: on what level of the bracket these scores have been given.
+* in RoundRobin mode: what group this score has been given in.
+* in Preliminary mode: on what level of the bracket these scores have been given.
+
+Valid round names are either numeric or:
+* PreQ1, PreQ2, PreQ3, PreQ4: For preliminary rounds
+* A, B, C, D: For RoundRobin rounds
+
+See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20RoundRobin.png) how Round/Branch/SubRound tie together the scores of Round Robin scores.
+
+See [this illustration](https://github.com/jaykay-design/WDSF-API/blob/master/Assets/WDSF%20API%20Breaking%20Score%20TopX.png) how Round/Branch/SubRound tie together the scores of TopX scores.
+
+
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>mode</td>
+<td>string</td>
+<td>Allowed are Preliminary, RoundRobin, TopX</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>branch</td>
+<td>decimal</td>
+<td>In TopX mode: Which branch in the final bracket these scores have been given.
+
+In RoundRobin mode: In which place in the group have these scores been given
+
+In Preliminary mode: In which battle have these scores been given
+
+</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>subround</td>
+<td>int</td>
+<td>Which round</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+
+<tr>
+<td>isred</td>
+<td>boolean</td>
+<td>Is this athlete red or blue (true for red)</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>technique</td>
+<td>int</td>
+<td>Technique</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>vocabulary</td>
+<td>int</td>
+<td>Vocabulary</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>originality</td>
+<td>int</td>
+<td>Originality</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>execution</td>
+<td>int</td>
+<td>Execution</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>musicality</td>
+<td>int</td>
+<td>Musicality</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>misbehaviour</td>
+<td>int</td>
+<td>Misbehaviour</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+</tbody></table>
+
 ### Threefold score
 
 Percent values are converted to integer, where 100% is 100;
@@ -902,7 +1015,6 @@ In Preliminary mode: In which battle have these scores been given
 </tr>
 
 </tbody></table>
-
 
 ### BreakingSeed score
 
