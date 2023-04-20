@@ -815,7 +815,7 @@ In Preliminary mode: In which battle these scores have been given
 
 ### WDSF Breaking score
 
-Percent values are converted to integer, where 100% is 100;
+Percent values are converted to decimal, where 100% is 100;
 The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
 * in RoundRobin mode: what group this score has been given in.
@@ -889,28 +889,28 @@ In Preliminary mode: In which battle have these scores been given
 
 <tr>
 <td>vocabulary</td>
-<td>int</td>
+<td>decimal</td>
 <td>Vocabulary</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
 <tr>
 <td>originality</td>
-<td>int</td>
+<td>decimal</td>
 <td>Originality</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
 <tr>
 <td>execution</td>
-<td>int</td>
+<td>decimal</td>
 <td>Execution</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
 <tr>
 <td>musicality</td>
-<td>int</td>
+<td>decimal</td>
 <td>Musicality</td>
 <td>yes</td>
 <td>yes</td>
