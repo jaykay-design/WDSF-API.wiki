@@ -993,7 +993,7 @@ In Preliminary mode: In which battle have these scores been given
 
 <tr>
 <td>physical</td>
-<td>int</td>
+<td>decimal</td>
 <td>Physical</td>
 <td>yes</td>
 <td>yes</td>
@@ -1001,14 +1001,14 @@ In Preliminary mode: In which battle have these scores been given
 
 <tr>
 <td>interpretation</td>
-<td>int</td>
+<td>decimal</td>
 <td>Interpretation</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
 <tr>
 <td>artistic</td>
-<td>int</td>
+<td>decimal</td>
 <td>Artistic</td>
 <td>yes</td>
 <td>yes</td>
