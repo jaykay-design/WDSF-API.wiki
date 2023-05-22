@@ -14,6 +14,7 @@
       * [ThreeFold](#threefold-score)
       * [WdsfBreaking](#wdsf-breaking-score)
       * [BreakingSeed](#breakingseed-score)
+      * [BreakingSeedByScore](#breakingseedbyscore-score)
    * [Batch Result Upload](#applicationvndworlddancesportresult)
    * [Couples](#applicationvndworlddancesportcouples)
    * [Couples export](#applicationvndworlddancesportcouplesexport)
@@ -1039,6 +1040,31 @@ Valid round names are either numeric or:
 </tr>
 
 </tbody></table>
+
+### BreakingSeedByScore score
+
+Valid round names are either numeric or:
+* PreSeed
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+<tr>
+<td>rank</td>
+<td>decimal</td>
+<td>The score given by the judge</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+
+</tbody></table>
+
 
 
 ### Links
