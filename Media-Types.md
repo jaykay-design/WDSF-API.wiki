@@ -288,7 +288,7 @@ Valid statuses are:
 
 *   Registered (the participant is registered but is not confirmed yet)
 *   Present (the participant has arrived at the venue and is taking part in the competition)
-*   Noshow (the participant has not arrived at the venue and *has not informed* anybody about this)
+*   Noshow (the participant has not arrived at the venue and *has **not** informed* anybody about this)
 *   Excused (the participant has not arrived at the venue and *has informed* the organizer about this)
 *   Disqualified (the participant has broken a rule and was disqualified from the competition)
 *   Withdrawn (the participant voluntarily withdraw frpom the compeititon due to injury, etc.)</td>
