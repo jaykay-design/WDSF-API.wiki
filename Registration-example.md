@@ -120,7 +120,7 @@ Continue as described in "Existing Couple".
 
 Single athletes can be registered with their MIN directly.
 
-Register the couple as a participant at the competition:
+Register the athlete as a participant at the competition:
 
 	POST /api/1/participant
 
@@ -151,7 +151,7 @@ Store the Id value locally as it is used when you submit results or want to chan
 To obtain a team ID browse the API at /api/1/team and use the name filter to locate a team. The Id column is the team Id.
 Teams can not be created via the API but must be managed by the national member body.
 
-Register the couple as a participant at the competition:
+Register the team as a participant at the competition:
 
 	POST /api/1/participant
 
