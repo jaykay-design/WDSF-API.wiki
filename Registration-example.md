@@ -56,7 +56,7 @@ The API will respond:
 
 	<status>
 	  <code>201</code>
-	  <message>Particiapnt created</message>
+	  <message>Participant created</message>
 	  <id>152341</id>
 	  <link
 		rel="http://services.worlddancesport.org/rel/competition/particiapnt"
@@ -115,6 +115,67 @@ The API will always return a generic couple ID. A couple will receive its RLS-ID
 Store the Id value locally as it is used when you register a participant.
 
 Continue as described in "Existing Couple".
+
+### Single athletes (Breaking, Solo, etc.)
+
+Single athletes can be registered with their MIN directly.
+
+Register the couple as a participant at the competition:
+
+	POST /api/1/participant
+
+	<participant kind="couple">
+	  <number>21</number>
+	  <status>Present</status>
+	  <competitionId>42694</competitionId>
+	  <personId>1000000</personId>
+	</participant>
+
+The API will respond:
+
+
+	<status>
+	  <code>201</code>
+	  <message>Participant created</message>
+	  <id>152341</id>
+	  <link
+		rel="http://services.worlddancesport.org/rel/competition/particiapnt"
+		type="application/vnd.worlddancesport.participant.single+xml"
+		xlink:href="https://services.worlddancesport.org/api/1/participant/152341"/>
+	</status>
+
+Store the Id value locally as it is used when you submit results or want to change/delete data of this participant.
+
+### Teams
+
+To obtain a team ID browse the API at /api/1/team and use the name filter to locate a team. The Id column is the team Id.
+Teams can not be created via the API but must be managed by the national member body.
+
+Register the couple as a participant at the competition:
+
+	POST /api/1/participant
+
+	<participant kind="couple">
+	  <number>21</number>
+	  <status>Present</status>
+	  <competitionId>42694</competitionId>
+	  <teamId>1234</teamId>
+	</participant>
+
+The API will respond:
+
+
+	<status>
+	  <code>201</code>
+	  <message>Participant created</message>
+	  <id>152341</id>
+	  <link
+		rel="http://services.worlddancesport.org/rel/competition/particiapnt"
+		type="application/vnd.worlddancesport.participant.team+xml"
+		xlink:href="https://services.worlddancesport.org/api/1/participant/152341"/>
+	</status>
+
+Store the Id value locally as it is used when you submit results or want to change/delete data of this participant.
 
 ## Other competitions
 
