@@ -20,6 +20,6 @@ This feature is only available on request (webmaster@wdsf.org).
 
 ## Registration
 
-To gain access to the service register at [https://www.worlddancesport.org/Account/Register](https://www.worlddancesport.org/Account/Register) and submit a request for access to [webmaster@wdsf.org](mailto:webmaster@wdsf.org) provising the name/surname and email address used when registering. **DO NOT** send then password.
+To gain read-only access to the service register at [https://sso.wdsf.org/Register/Account/ServiceConsumer](https://sso.wdsf.org/Register/Account/ServiceConsumer).
 
 The username and password provided during the registration are used for the HTTP Basic Authentication.
