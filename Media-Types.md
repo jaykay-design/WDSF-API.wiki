@@ -1062,6 +1062,13 @@ Valid round names are either numeric or:
 <td>yes</td>
 <td>yes</td>
 </tr>
+<tr>
+<td>isIgnored</td>
+<td>boolean</td>
+<td>This score is ignored for the calculation</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
 
 </tbody></table>
 
