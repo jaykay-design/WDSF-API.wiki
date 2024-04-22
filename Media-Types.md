@@ -9,7 +9,7 @@
       * [Skating Final](#final-score)
       * [OnScale](#on-scale-score)
       * [OnScale IDO](#on-scale-ido-score)
-      * [OnScale v2-3](#on-scale-score-version-202130)
+      * [OnScale v2-3/Skating](#on-scale-score-version-202130skating)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
       * [WdsfBreaking](#wdsf-breaking-score)
@@ -413,7 +413,7 @@ Valid names are listed in the [XML schema](https://services.worlddancesport.org/
 <td>isGroupDance</td>
 <td>bool</td>
 <td>True if this dance was a group dance, false if it was a solo dance.  
-This attribute only applies when OnScale3 scores are used and is false/ignored with any other scoring method.</td>
+This attribute only applies when OnScale3/OnScaleSkating scores are used and is false/ignored with any other scoring method.</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
@@ -573,7 +573,7 @@ In case of a reduction it is the official id of the chairman.</td>
 <td>yes</td>
 </tr></tbody></table>
 
-### On-Scale score (Version 2.0/2.1/3.0)
+### On-Scale score (Version 2.0/2.1/3.0/Skating)
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
