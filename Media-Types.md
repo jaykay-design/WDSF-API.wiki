@@ -11,6 +11,7 @@
       * [OnScale IDO](#on-scale-ido-score)
       * [OnScale v2-3/Skating](#on-scale-score-version-202130skating)
       * [OnScaleDisco](#on-scale-disco-score)
+      * [DiscoTieBreak](#disco-tie-break-score)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
       * [WdsfBreaking](#wdsf-breaking-score)
@@ -654,6 +655,24 @@ In case of a reduction it is the official id of the chairman.</td>
 </tr>
 </tbody></table>
 
+### Disco Tie Break score
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>rank</td>
+<td>int</td>
+<td>The rank</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody></table>
 
 ### Trivium score
 
