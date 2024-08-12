@@ -22,7 +22,7 @@ There are 7 main entry points for the API
 
 For testing purposes a sandbox API is available at [https://sandbox.worlddancesport.org/api/1](https://sandbox.worlddancesport.org/api/1). A copy of the live WDSF website with the data from the sandbox API is available at [https://staging.worlddancesport.org/](http://staging.worlddancesport.org/).
 
-The sandbox and staging environment can be activated for a 4 hour period by going to the [developer console](https://www.worlddancesport.org/Developer). If you would like to use this feature please contact [webmaster@wdsf.org](mailto:webmaster@wdsf.org).
+The sandbox and staging environment can be activated for a 4 hour period by going to the [developer console](https://my.wdsf.org/Developer). If you would like to use this feature please contact [webmaster@wdsf.org](mailto:webmaster@wdsf.org).
 
 ## Filtering
 
