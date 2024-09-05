@@ -981,6 +981,7 @@ In Preliminary mode: In which battle have these scores been given
 <td>routine</td>
 <td>int</td>
 <td>Routine
+
 * 0 = (no change)
 * 1 = A (+20%)
 * 2 = B (+10%)
@@ -988,6 +989,7 @@ In Preliminary mode: In which battle have these scores been given
 * 4 = D (-5%)
 * 5 = E (-10%)
 * 6 = F (-20%)
+
 </td>
 <td>yes</td>
 <td>yes</td>
