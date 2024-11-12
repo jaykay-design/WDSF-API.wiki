@@ -1074,7 +1074,7 @@ In Preliminary mode: In which battle have these scores been given
 <tr>
 <td>interpretation</td>
 <td>decimal</td>
-<td>Interpretation</td>
+<td>Interpretation (show as Performativity on website)</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
