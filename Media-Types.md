@@ -391,6 +391,13 @@ For Breaking, please see Trivium, Threefold, WDSF Breaking and BreakingSeed type
 <td>yes</td>
 </tr>
 <tr>
+<td>recalls</td>
+<td>integer</td>
+<td>Indicates how many participants are recalled for the next round. Only applies to OnScaleSkating scores.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
 <td>dances</td>
 <td>list of dance</td>
 <td>The dances of this round</td>
