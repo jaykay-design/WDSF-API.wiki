@@ -1911,7 +1911,7 @@ This media type contains a list of persons.
 <td>nationalReference</td>
 <td>string</td>
 <td>The national reference</td>
-<td>no</td>
+<td>yes</td>
 <td>no</td>
 </tr>
 <tr>
@@ -1942,21 +1942,21 @@ This media type contains a list of persons.
 <td>status</td>
 <td>string</td>
 <td>The status of the license</td>
-<td>yes)</td>
+<td>no</td>
 <td>no</td>
 </tr>
 <tr>
 <td>division</td>
 <td>string</td>
 <td>The division of the license</td>
-<td>yes)</td>
+<td>no</td>
 <td>no</td>
 </tr>
 <tr>
 <td>expiresOn</td>
 <td>date</td>
 <td>The date this license expires or has expired</td>
-<td>yes)</td>
+<td>no</td>
 <td>no</td>
 </tr>
 <tr>
