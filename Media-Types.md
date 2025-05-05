@@ -11,6 +11,7 @@
       * [OnScale IDO](#on-scale-ido-score)
       * [OnScale v2-3/Skating](#on-scale-score-version-202130skating)
       * [OnScaleDisco](#on-scale-disco-score)
+      * [OnScaleDisco3](#on-scale-disco-3-score)
       * [DiscoTieBreak](#disco-tie-break-score)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
@@ -676,6 +677,42 @@ In case of a reduction it is the official id of the chairman.</td>
 <td>rank</td>
 <td>int</td>
 <td>The rank</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody></table>
+
+
+### On-Scale Disco 3 score
+
+Same as OnScaleDisco but with AJS calculation
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>t</td>
+<td>decimal</td>
+<td>The score for Technique</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>c</td>
+<td>decimal</td>
+<td>The score for Choreography</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>p</td>
+<td>decimal</td>
+<td>The score for Performance</td>
 <td>yes</td>
 <td>yes</td>
 </tr>
