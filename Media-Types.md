@@ -13,7 +13,7 @@
       * [OnScaleDisco](#on-scale-disco-score)
       * [OnScaleDisco3](#on-scale-disco-3-score)
       * [DiscoTieBreak](#disco-tie-break-score)
-      * [OnScaleMtc](#on-scale-mtc3-score)
+      * [OnScaleMtc](#on-scale-mtc-score)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
       * [WdsfBreaking](#wdsf-breaking-score)
