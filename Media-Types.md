@@ -755,7 +755,7 @@ Score with 3 components usign AJS. Used in Hip-Hop.
 </tr>
 </tbody></table>
 
-### On-Scale TCPSscore
+### On-Scale TCPS score
 
 Score with 3 or 4 components usign AJS. Used in Stage Dances.
 
