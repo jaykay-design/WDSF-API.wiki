@@ -5,9 +5,15 @@ It's recommended to verify the TLS's certificate validity to avoid a "man-in-the
 
 # Authorization
 
+## API v1
 Authorization for the service is achieved by standard HTTP Basic Authentication.
 
 For details read up on the [HTTP specification](http://www.w3.org/Protocols/HTTP/1.0/spec.html#BasicAA) or [Wikipedia article](http://en.wikipedia.org/wiki/Basic_access_authentication).
+
+##API v2
+Authorization is handled by adding the HTTP header X-WDSF-API-KEY with the value of the token you can generate in your WDSF profile [here](https://my.wdsf.org/Account/Manage/Tokens).
+
+
 
 # Impersonating
 
