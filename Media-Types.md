@@ -2238,47 +2238,90 @@ This media type contains the world ranking list for singles.
 </tr>
 </tbody></table>
 
-## application/vnd.worlddancesport.status
+## application/vnd.worlddancesport.schedule
 
-This media type contains information about an executed REST request.
+Competition schedule (v2 only)
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Createable</th></tr>
 <tr>
-<td>code</td>
-<td>int</td>
-<td>The HTTP status code</td>
-<td>no</td>
-<td>no</td>
-</tr>
-<tr>
-<td>message</td>
-<td>string</td>
-<td>Detail about the success of failure</td>
-<td>no</td>
-<td>no</td>
-</tr>
-<tr>
 <td>id</td>
-<td>int or string</td>
-<td>the id of a newly created resource</td>
+<td>guid</td>
+<td>The id</td>
 <td>no</td>
 <td>no</td>
 </tr>
 <tr>
-<td>messageid (v2 only)</td>
+<td>groupId</td>
 <td>int</td>
-<td>the id of the message (can be used for l12n)</td>
+<td>The id of the competition group this schedule belongs to</td>
 <td>no</td>
-<td>no</td>
+<td>yes</td>
 </tr>
 <tr>
-<td>error (v2 only)</td>
-<td>string</td>
-<td>additional error message</td>
+<td>competitionid (optional)</td>
+<td>int</td>
+<td>the id of the competition</td>
 <td>no</td>
-<td>no</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>time</td>
+<td>datetime</td>
+<td>the full date and time of the schedule entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>expectedMinutes</td>
+<td>int</td>
+<td>duration of this scheduel entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>text</td>
+<td>string (255)</td>
+<td>description of the entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>round (optional)</td>
+<td>string (100)</td>
+<td>rounds danced during this entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>dances (optional)</td>
+<td>string (100)</td>
+<td>dances danced during this entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>heats (optional)</td>
+<td>int</td>
+<td>description of the entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>participants (optional)</td>
+<td>string (100)</td>
+<td>startnumbers of participants dancing during this entry</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>participantIds (optional)</td>
+<td>int array</td>
+<td>participant Ids dancing during this entry</td>
+<td>yes</td>
+<td>yes</td>
 </tr>
 </tbody></table>
+
 ## application/vnd.worlddancesport.status
 
 This media type contains information about an executed REST request.
