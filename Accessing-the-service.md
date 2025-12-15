@@ -8,6 +8,8 @@ The service uses [REST](http://en.wikipedia.org/wiki/Representational_State_Tran
 
 The current version of the API is 1 thus the root API uri is [https://services.worlddancesport.org/api/1](https://services.worlddancesport.org/api/1)
 
+The version 2 of the API root is (provisionally) here: [https://api.wdsf.org/api/2]{https://api.wdsf.org/api/2}
+
 There are 7 main entry points for the API
 
 *   person data -> /api/1/person
