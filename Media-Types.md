@@ -35,6 +35,7 @@
    * [Ranking Couples](#applicationvndworlddancesportranking)
    * [Ranking Teams](#applicationvndworlddancesportrankingteams)
    * [Ranking Singles](#applicationvndworlddancesportrankingsingles)
+   * [Schedule](#applicationvndworlddancesportschedule)
    * [Status](#applicationvndworlddancesportstatus)
 
 # General
@@ -2262,7 +2263,63 @@ This media type contains information about an executed REST request.
 <td>the id of a newly created resource</td>
 <td>no</td>
 <td>no</td>
-</tr></tbody></table>
+</tr>
+<tr>
+<td>messageid (v2 only)</td>
+<td>int</td>
+<td>the id of the message (can be used for l12n)</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>error (v2 only)</td>
+<td>string</td>
+<td>additional error message</td>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody></table>
+## application/vnd.worlddancesport.status
+
+This media type contains information about an executed REST request.
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Createable</th></tr>
+<tr>
+<td>code</td>
+<td>int</td>
+<td>The HTTP status code</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>message</td>
+<td>string</td>
+<td>Detail about the success of failure</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>id</td>
+<td>int or string</td>
+<td>the id of a newly created resource</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>messageid (v2 only)</td>
+<td>int</td>
+<td>the id of the message (can be used for l12n)</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>error (v2 only)</td>
+<td>string</td>
+<td>additional error message</td>
+<td>no</td>
+<td>no</td>
+</tr>
+</tbody></table>
 
 ### Links
 
