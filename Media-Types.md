@@ -15,6 +15,7 @@
       * [DiscoTieBreak](#disco-tie-break-score)
       * [OnScaleMtc](#on-scale-mtc-score)
       * [OnScaleTcps](#on-scale-tcps-score)
+      * [OnScaleTvoem](#on-scale-tvoem-score)
       * [Trivium](#trivium-score)
       * [ThreeFold](#threefold-score)
       * [WdsfBreaking](#wdsf-breaking-score)
@@ -793,6 +794,55 @@ Score with 3 or 4 components usign AJS. Used in Stage Dances.
 <td>s</td>
 <td>decimal</td>
 <td>The score for Show (set to zero if not ShowDance Stage dance)</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody></table>
+
+### On-Scale TVOEM score
+
+Score with 5 components usign AJS. Used in HipHop.
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>t</td>
+<td>decimal</td>
+<td>The score for Technique</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>v</td>
+<td>decimal</td>
+<td>The score for vocabulary</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>o</td>
+<td>decimal</td>
+<td>The score for Originality</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>e</td>
+<td>decimal</td>
+<td>The score for Execution</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>m</td>
+<td>decimal</td>
+<td>The score for Musicality<td>
 <td>yes</td>
 <td>yes</td>
 </tr>
