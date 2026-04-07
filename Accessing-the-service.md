@@ -198,7 +198,7 @@ The length of the content of a POST or PUT request (see [RFC2616](http://www.w3.
 
 ## Authorization
 
-Sends the authorization information to the API see [Authentication](/wiki/spaces/PUB/pages/491733/Authentication).
+Sends the authorization information to the API see [Authentication](https://github.com/jaykay-design/WDSF-API/wiki/Authentication).
 
 <table>
 
