@@ -2399,7 +2399,7 @@ This media type contains information about an executed REST request.
 <td>no</td>
 </tr>
 <tr>
-<td>messageid (v2 only)</td>
+<td>messageId (v2 only)</td>
 <td>int</td>
 <td>the id of the message (can be used for l12n)</td>
 <td>no</td>
