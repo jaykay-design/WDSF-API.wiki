@@ -1,5 +1,3 @@
-# Localisation (v2 API only)
-
 The API answers in English only. It does not read `Accept-Language` and it does not translate anything.
 Instead, every [status message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
 carries a numeric **`messageId`** that identifies the condition. Your application maps that id to a
