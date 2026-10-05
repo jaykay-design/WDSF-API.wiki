@@ -153,7 +153,7 @@ defined but not returned by any endpoint at the moment; translate it anyway.
 | 2000 | `Schedule_GroupFilterMissing` | A groupId must be specified for the schedule. | 409 |
 | 2001 | `Schedule_CompetitionNotFound` | The competition could not be found. | reserved |
 | 2002 | `Schedule_AlreadyStarted` | The schedule has already started. | reserved |
-| 2003 | `Schedule_Committed` | The scheduel has been committed. | reserved |
+| 2003 | `Schedule_Committed` | The schedule has been committed. | reserved |
 
 ### Competitions
 
@@ -335,7 +335,7 @@ The simplest form: look the response's `messageId` up directly. Suggested file n
   "2000": "A groupId must be specified for the schedule.",
   "2001": "The competition could not be found.",
   "2002": "The schedule has already started.",
-  "2003": "The scheduel has been committed.",
+  "2003": "The schedule has been committed.",
   "3000": "Access to this competition is denied.",
   "3001": "The competition does not exist.",
   "3002": "The competition is closed or cancelled.",
@@ -456,7 +456,7 @@ For libraries that work with named keys. Resolve the name from the id with the T
   "Schedule_GroupFilterMissing": "A groupId must be specified for the schedule.",
   "Schedule_CompetitionNotFound": "The competition could not be found.",
   "Schedule_AlreadyStarted": "The schedule has already started.",
-  "Schedule_Committed": "The scheduel has been committed.",
+  "Schedule_Committed": "The schedule has been committed.",
   "Competition_AccessDenied": "Access to this competition is denied.",
   "Competition_NotFound": "The competition does not exist.",
   "Competition_Closed": "The competition is closed or cancelled.",
@@ -577,7 +577,7 @@ messageId,key,en
 2000,Schedule_GroupFilterMissing,"A groupId must be specified for the schedule."
 2001,Schedule_CompetitionNotFound,"The competition could not be found."
 2002,Schedule_AlreadyStarted,"The schedule has already started."
-2003,Schedule_Committed,"The scheduel has been committed."
+2003,Schedule_Committed,"The schedule has been committed."
 3000,Competition_AccessDenied,"Access to this competition is denied."
 3001,Competition_NotFound,"The competition does not exist."
 3002,Competition_Closed,"The competition is closed or cancelled."
@@ -702,7 +702,7 @@ Save as `WdsfStatus.resx` and add `WdsfStatus.de.resx` etc. per language. Lookup
   <data name="Status_2000" xml:space="preserve"><value>A groupId must be specified for the schedule.</value><comment>Schedule_GroupFilterMissing</comment></data>
   <data name="Status_2001" xml:space="preserve"><value>The competition could not be found.</value><comment>Schedule_CompetitionNotFound</comment></data>
   <data name="Status_2002" xml:space="preserve"><value>The schedule has already started.</value><comment>Schedule_AlreadyStarted</comment></data>
-  <data name="Status_2003" xml:space="preserve"><value>The scheduel has been committed.</value><comment>Schedule_Committed</comment></data>
+  <data name="Status_2003" xml:space="preserve"><value>The schedule has been committed.</value><comment>Schedule_Committed</comment></data>
   <data name="Status_3000" xml:space="preserve"><value>Access to this competition is denied.</value><comment>Competition_AccessDenied</comment></data>
   <data name="Status_3001" xml:space="preserve"><value>The competition does not exist.</value><comment>Competition_NotFound</comment></data>
   <data name="Status_3002" xml:space="preserve"><value>The competition is closed or cancelled.</value><comment>Competition_Closed</comment></data>
@@ -822,7 +822,7 @@ wdsf.status.1025=The participant is not eligible for this competition.
 wdsf.status.2000=A groupId must be specified for the schedule.
 wdsf.status.2001=The competition could not be found.
 wdsf.status.2002=The schedule has already started.
-wdsf.status.2003=The scheduel has been committed.
+wdsf.status.2003=The schedule has been committed.
 wdsf.status.3000=Access to this competition is denied.
 wdsf.status.3001=The competition does not exist.
 wdsf.status.3002=The competition is closed or cancelled.
