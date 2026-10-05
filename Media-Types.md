@@ -2401,7 +2401,7 @@ This media type contains information about an executed REST request.
 <tr>
 <td>messageId (v2 only)</td>
 <td>int</td>
-<td>the id of the message (can be used for l12n)</td>
+<td>the id of the message (can be used for [l10n](https://github.com/jaykay-design/WDSF-API/wiki/Localisation-(v2-API-only))</td>
 <td>no</td>
 <td>no</td>
 </tr>
