@@ -364,6 +364,13 @@ Only for application/vnd.worlddancesport.participant.single</td>
 <td>yes</td>
 </tr>
 <tr>
+<td>performanceName</td>
+<td>string</td>
+<td>The name of the show or routine, as entered in the competition registration. Null when none was entered.</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
 <td>rounds</td>
 <td>list of round</td>
 <td>the results for this participant</td>

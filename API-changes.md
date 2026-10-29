@@ -1,5 +1,10 @@
 Changes to the v2 API, newest first.
 
+## 2026-10-29: performance names for couples
+
+`GET /api/2/participant/{participantId}` returns `performanceName` for couple participants too, as it
+already did for single and team participants. It is null when none was entered.
+
 ## 2026-10-29: Last-Modified on participant music
 
 `GET /api/2/participant/{participantId}/music` sends `Last-Modified` (the latest upload time of the
