@@ -11,7 +11,7 @@ share a budget per client IP (they are rejected by authentication anyway).
 | **Exports** | 1 request per minute, per export endpoint | `GET /api/2/couple/export`, `GET /api/2/person/export` |
 | **Lists (filtered)** | 3 requests per second | Any list endpoint called with at least one filter parameter |
 | **Lists (unfiltered)** | 1 request per second | Any list endpoint called without filters (`page`/`pageSize` alone do **not** count as filters) |
-| **Detail reads** | 10 requests per second | All `GET .../{id}` endpoints and `GET /api/2/age/CheckForCompetition/...` |
+| **Detail reads** | 20 requests per second | All `GET .../{id}` endpoints, `GET /api/2/age/CheckForCompetition/...` and `GET /api/2/participant/{participantId}/music` |
 | **Writes** | not rate limited | All `POST`/`PUT`/`DELETE` endpoints |
 
 The list endpoints are: `competition`, `participant`, `official`, `couple`, `person`,

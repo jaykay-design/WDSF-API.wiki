@@ -61,3 +61,15 @@ page and in its import files.
 
 **What you need to do:** nothing, unless you want to use the endpoint. If your application maps
 `messageId` values to texts, add 1027.
+
+---
+
+## 2026-08-11: detail reads allow 20 requests per second
+
+The rate limit for single-resource reads (`GET .../{id}` and `GET /api/2/age/CheckForCompetition/...`)
+went up from 10 to 20 requests per second per token. The
+[Rate limiting](https://github.com/jaykay-design/WDSF-API/wiki/Rate-limiting) page said 10 until
+2026-10-29.
+
+**What you need to do:** nothing. A client that throttles itself to 10 per second keeps working and
+may go faster.
