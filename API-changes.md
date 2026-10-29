@@ -1,5 +1,11 @@
 Changes to the v2 API, newest first.
 
+## 2026-10-29: Last-Modified on participant music
+
+`GET /api/2/participant/{participantId}/music` sends `Last-Modified` (the latest upload time of the
+music), answers `HEAD` with the headers only, and answers `304` to an `If-Modified-Since` that is
+not older.
+
 ## 2026-10-29: participant music download
 
 New: `GET /api/2/participant/{participantId}/music`, scrutiny and service-provider tokens only
