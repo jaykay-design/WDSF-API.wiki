@@ -13,4 +13,5 @@ This documentation is divided in to 6 sections:
 * "[Resource hierarchy](https://github.com/jaykay-design/WDSF-API/wiki/Resource-hierarchy)" provides a general overview of all resources and their relations
 * "[Competition lifetime](https://github.com/jaykay-design/WDSF-API/wiki/Competition-lifetime)" explains the different stati of a competition.
 * "[Examples](https://github.com/jaykay-design/WDSF-API/wiki/Examples)" shows exactly what it says.
+* "[API changes](https://github.com/jaykay-design/WDSF-API/wiki/API-changes)" lists every change to the v2 API, newest first. Check it before you update your integration.
 * "[API Client](https://github.com/jaykay-design/WDSF-API/wiki/API-Client)" is a library you can use to access the WDS API in your own software.

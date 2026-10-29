@@ -3,7 +3,7 @@ Instead, every [status message](https://github.com/jaykay-design/WDSF-API/wiki/M
 carries a numeric **`messageId`** that identifies the condition. Your application maps that id to a
 text in the language of your user.
 
-This page lists all 109 message ids with their English text, followed by the same list in
+This page lists all 111 message ids with their English text, followed by the same list in
 [ready-to-import formats](#import-formats) (JSON, CSV, .resx, .properties, TypeScript, C#).
 
 ## The status message
@@ -145,6 +145,8 @@ defined but not returned by any endpoint at the moment; translate it anyway.
 | 1023 | `Participant_DeleteFailed` | The participant could not be deleted. | 409 |
 | 1024 | `Participant_CoupleIdInvalid` | The couple ID is not a valid couple key. | 409 |
 | 1025 | `Participant_NotEligible` | The participant is not eligible for this competition. | 409 |
+| 1026 | `Participant_PartnerInDiscipline` | An athlete of the couple already dances this discipline with another partner. | 409 |
+| 1027 | `Participant_MusicNotFound` | The participant has no approved music. | 404 |
 
 ### Schedule
 
@@ -286,7 +288,7 @@ defined but not returned by any endpoint at the moment; translate it anyway.
 
 ## Import formats
 
-All blocks below hold the same 109 entries as the tables above. Copy the one that fits your
+All blocks below hold the same 111 entries as the tables above. Copy the one that fits your
 platform, keep it as the English base file, and add one copy per language.
 
 <details>
@@ -332,6 +334,8 @@ The simplest form: look the response's `messageId` up directly. Suggested file n
   "1023": "The participant could not be deleted.",
   "1024": "The couple ID is not a valid couple key.",
   "1025": "The participant is not eligible for this competition.",
+  "1026": "An athlete of the couple already dances this discipline with another partner.",
+  "1027": "The participant has no approved music.",
   "2000": "A groupId must be specified for the schedule.",
   "2001": "The competition could not be found.",
   "2002": "The schedule has already started.",
@@ -453,6 +457,8 @@ For libraries that work with named keys. Resolve the name from the id with the T
   "Participant_DeleteFailed": "The participant could not be deleted.",
   "Participant_CoupleIdInvalid": "The couple ID is not a valid couple key.",
   "Participant_NotEligible": "The participant is not eligible for this competition.",
+  "Participant_PartnerInDiscipline": "An athlete of the couple already dances this discipline with another partner.",
+  "Participant_MusicNotFound": "The participant has no approved music.",
   "Schedule_GroupFilterMissing": "A groupId must be specified for the schedule.",
   "Schedule_CompetitionNotFound": "The competition could not be found.",
   "Schedule_AlreadyStarted": "The schedule has already started.",
@@ -574,6 +580,8 @@ messageId,key,en
 1023,Participant_DeleteFailed,"The participant could not be deleted."
 1024,Participant_CoupleIdInvalid,"The couple ID is not a valid couple key."
 1025,Participant_NotEligible,"The participant is not eligible for this competition."
+1026,Participant_PartnerInDiscipline,"An athlete of the couple already dances this discipline with another partner."
+1027,Participant_MusicNotFound,"The participant has no approved music."
 2000,Schedule_GroupFilterMissing,"A groupId must be specified for the schedule."
 2001,Schedule_CompetitionNotFound,"The competition could not be found."
 2002,Schedule_AlreadyStarted,"The schedule has already started."
@@ -699,6 +707,8 @@ Save as `WdsfStatus.resx` and add `WdsfStatus.de.resx` etc. per language. Lookup
   <data name="Status_1023" xml:space="preserve"><value>The participant could not be deleted.</value><comment>Participant_DeleteFailed</comment></data>
   <data name="Status_1024" xml:space="preserve"><value>The couple ID is not a valid couple key.</value><comment>Participant_CoupleIdInvalid</comment></data>
   <data name="Status_1025" xml:space="preserve"><value>The participant is not eligible for this competition.</value><comment>Participant_NotEligible</comment></data>
+  <data name="Status_1026" xml:space="preserve"><value>An athlete of the couple already dances this discipline with another partner.</value><comment>Participant_PartnerInDiscipline</comment></data>
+  <data name="Status_1027" xml:space="preserve"><value>The participant has no approved music.</value><comment>Participant_MusicNotFound</comment></data>
   <data name="Status_2000" xml:space="preserve"><value>A groupId must be specified for the schedule.</value><comment>Schedule_GroupFilterMissing</comment></data>
   <data name="Status_2001" xml:space="preserve"><value>The competition could not be found.</value><comment>Schedule_CompetitionNotFound</comment></data>
   <data name="Status_2002" xml:space="preserve"><value>The schedule has already started.</value><comment>Schedule_AlreadyStarted</comment></data>
@@ -819,6 +829,8 @@ wdsf.status.1022=WDSF Title Competitions and Grand Slams only allow registration
 wdsf.status.1023=The participant could not be deleted.
 wdsf.status.1024=The couple ID is not a valid couple key.
 wdsf.status.1025=The participant is not eligible for this competition.
+wdsf.status.1026=An athlete of the couple already dances this discipline with another partner.
+wdsf.status.1027=The participant has no approved music.
 wdsf.status.2000=A groupId must be specified for the schedule.
 wdsf.status.2001=The competition could not be found.
 wdsf.status.2002=The schedule has already started.
@@ -939,6 +951,8 @@ export enum WdsfStatusMessage {
   Participant_DeleteFailed = 1023,
   Participant_CoupleIdInvalid = 1024,
   Participant_NotEligible = 1025,
+  Participant_PartnerInDiscipline = 1026,
+  Participant_MusicNotFound = 1027,
   Schedule_GroupFilterMissing = 2000,
   Schedule_CompetitionNotFound = 2001,
   Schedule_AlreadyStarted = 2002,
@@ -1061,6 +1075,8 @@ public enum WdsfStatusMessage
     Participant_DeleteFailed = 1023,
     Participant_CoupleIdInvalid = 1024,
     Participant_NotEligible = 1025,
+    Participant_PartnerInDiscipline = 1026,
+    Participant_MusicNotFound = 1027,
     Schedule_GroupFilterMissing = 2000,
     Schedule_CompetitionNotFound = 2001,
     Schedule_AlreadyStarted = 2002,
