@@ -2094,6 +2094,13 @@ This media type contains a list of persons.
 <td>The licenses of this person.</td>
 <td>no</td>
 <td>no</td>
+</tr>
+<tr>
+<td>emails</td>
+<td>list of string</td>
+<td>The person's e-mail addresses, the default one first (XML: <code>&lt;emails&gt;&lt;email&gt;…&lt;/email&gt;&lt;/emails&gt;</code>). Only for scrutiny and service-provider tokens; omitted for every other token.</td>
+<td>no</td>
+<td>no</td>
 </tr></tbody></table>
 
 ### Links

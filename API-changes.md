@@ -1,5 +1,12 @@
 Changes to the v2 API, newest first.
 
+## 2026-10-29: e-mail addresses on the person detail
+
+`GET /api/2/person/{min}` returns the person's e-mail addresses in a new `emails` list (JSON: an
+array of strings; XML: `<emails><email>…</email></emails>`), the default address first. Scrutiny and
+service-provider tokens only; for every other token the field is omitted, the rest of the response
+is unchanged. A person without an address gets an empty list.
+
 ## 2026-10-29: performance names for couples
 
 `GET /api/2/participant/{participantId}` returns `performanceName` for couple participants too, as it
