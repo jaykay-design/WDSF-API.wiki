@@ -371,6 +371,25 @@ Only for application/vnd.worlddancesport.participant.single</td>
 <td>no</td>
 </tr>
 <tr>
+<td>coach</td>
+<td>string</td>
+<td>Whether the participant has a confirmed WDSF coach for the competition's discipline (v2 only, list and detail)  
+Valid values are:
+
+*   No (no confirmed coach for the competition's discipline)
+*   Yes (at least one confirmed coach who may act as coach at the event)
+*   Blocked (every confirmed coach is an adjudicator of a competition in the same event group and may not act as coach there)</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>coaches</td>
+<td>list of coach</td>
+<td>The confirmed WDSF coaches of the participant for the competition's discipline, ordered by surname; empty when there is none (v2 only, detail only). Each coach has `min`, `name`, `surname`, `discipline` (the discipline's xml name), `blocked` (true for an adjudicator of a competition in the same event group) and a `link` to the person (rel `coach/person`).</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
 <td>rounds</td>
 <td>list of round</td>
 <td>the results for this participant</td>

@@ -1,5 +1,36 @@
 Changes to the v2 API, newest first.
 
+## 2026-11-02: coaches on participants (v2 only)
+
+**v2 only.** The legacy v1 API (`/api/1/participant`) does not carry these fields and will not get
+them; clients that want a participant's coaches move to v2.
+
+`GET /api/2/participant` carries a new `coach` field on every entry: `No` (no confirmed WDSF coach
+for the competition's discipline), `Yes` (at least one who may act as coach at the event) or
+`Blocked` (every such coach is an adjudicator of a competition in the same event group and may
+not act as coach there). The list names no coaches.
+
+`GET /api/2/participant/{participantId}` carries a new `coaches` list (JSON: an array; XML:
+`<coaches><coach>…</coach></coaches>`), one entry per confirmed coach for the competition's
+discipline, ordered by surname: `min`, `name`, `surname`, `discipline` (the discipline's xml name),
+`blocked` (true for an adjudicator of a competition in the same event group) and a `link` to
+`/api/2/person/{min}` (rel `coach/person`). Empty when there is none.
+
+Coaches come from the coach licensing pilot: a licensed coach and the athletes confirm the link
+per discipline in My WDSF. A Ten Dance competition takes Ten Dance links only. Every token sees
+both fields; nothing else on the two endpoints changed. The fields are described on the
+[Media Types](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types) page.
+
+## 2026-11-01: coach licences (new licence type and status)
+
+`GET /api/2/person/{min}` and the person list can now return a licence with `type` = `Coach` and,
+for coaches only, `status` = `Provisional` (a coach licence granted but not yet certified by the
+WDSF Academy; it is in good standing). A coach licence carries no disciplines and no grade. The
+`type` and `status` filters of `GET /api/2/person` accept the two new values; the default
+`status=Active` filter does not include `Provisional`, so pass it explicitly to list provisional
+coaches. The person export's "active licences" summary counts a Provisional coach licence as
+active. People whose only licence is a coach licence are retrievable by MIN like anyone else.
+
 ## 2026-10-29: e-mail addresses on the person detail
 
 `GET /api/2/person/{min}` returns the person's e-mail addresses in a new `emails` list (JSON: an
