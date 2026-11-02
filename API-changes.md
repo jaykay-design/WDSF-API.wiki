@@ -16,11 +16,6 @@ discipline, ordered by surname: `min`, `name`, `surname`, `discipline` (the disc
 `blocked` (true for an adjudicator of a competition in the same event group) and a `link` to
 `/api/2/person/{min}` (rel `coach/person`). Empty when there is none.
 
-Coaches come from the coach licensing pilot: a licensed coach and the athletes confirm the link
-per discipline in My WDSF. A Ten Dance competition takes Ten Dance links only. Every token sees
-both fields; nothing else on the two endpoints changed. The fields are described on the
-[Media Types](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types) page.
-
 ## 2026-11-01: coach licences (new licence type and status)
 
 `GET /api/2/person/{min}` and the person list can now return a licence with `type` = `Coach` and,
