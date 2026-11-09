@@ -9,6 +9,7 @@ This documentation is divided in to 6 sections:
 * "[Accessing the service](https://github.com/jaykay-design/WDSF-API/wiki/Accessing-the-service)" describes where to access the API and what HTTP headers are to be set or expected from the API.
 * "[Authentication](https://github.com/jaykay-design/WDSF-API/wiki/Authentication)" explains how to get permission to access the API
 * "[Media types](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types)" describes the data being sent to and receive from the API
+* "[Scoring methods](https://github.com/jaykay-design/WDSF-API/wiki/Scoring-methods)" explains how each score type is turned into a result.
 * "[Link relations](https://github.com/jaykay-design/WDSF-API/wiki/Link-relations)" explains how most resources in the API are linked together.
 * "[Resource hierarchy](https://github.com/jaykay-design/WDSF-API/wiki/Resource-hierarchy)" provides a general overview of all resources and their relations
 * "[Competition lifetime](https://github.com/jaykay-design/WDSF-API/wiki/Competition-lifetime)" explains the different stati of a competition.
