@@ -298,7 +298,7 @@ The request was successful
 
 <td>
 
-The requested resource or a confirmation [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
+The requested resource or a confirmation [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus)
 
 </td>
 
@@ -320,7 +320,7 @@ The resource was stored successfully
 
 <td>
 
-[message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus) about the added resource
+[message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus) about the added resource
 
 </td>
 
@@ -342,7 +342,7 @@ The resource was updated successfully
 
 <td>
 
-[message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus) about the updated resource
+[message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus) about the updated resource
 
 </td>
 
@@ -418,7 +418,7 @@ Access to this resource is forbidden.
 
 <td>
 
-Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus)
 
 </td>
 
@@ -440,7 +440,7 @@ The requested resource does not exist.
 
 <td>
 
-Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus)
 
 </td>
 
@@ -462,7 +462,7 @@ The resource could not be added/updated because of a conflict.
 
 <td>
 
-Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus)
 
 </td>
 
@@ -484,7 +484,7 @@ The 'Content-Type' or 'Accept' header is missing or not supported.
 
 <td>
 
-Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
+Error [message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus)
 
 </td>
 

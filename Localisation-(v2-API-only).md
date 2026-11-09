@@ -1,10 +1,10 @@
 The API answers in English only. It does not read `Accept-Language` and it does not translate anything.
-Instead, every [status message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#applicationvndworlddancesportstatus)
+Instead, every [status message](https://github.com/jaykay-design/WDSF-API/wiki/Media-Types#user-content-applicationvndworlddancesportstatus)
 carries a numeric **`messageId`** that identifies the condition. Your application maps that id to a
 text in the language of your user.
 
 This page lists all 111 message ids with their English text, followed by the same list in
-[ready-to-import formats](#import-formats) (JSON, CSV, .resx, .properties, TypeScript, C#).
+[ready-to-import formats](#user-content-import-formats) (JSON, CSV, .resx, .properties, TypeScript, C#).
 
 ## The status message
 
@@ -78,22 +78,22 @@ defined but not returned by any endpoint at the moment; translate it anyway.
 
 | Range | Area |
 |---|---|
-| 1 to 8 | [General](#general) |
-| 100 to 101 | [Authorisation](#authorisation) |
-| 1000 to 1025 | [Participants](#participants) |
-| 2000 to 2003 | [Schedule](#schedule) |
-| 3000 to 3020 | [Competitions](#competitions) |
-| 4000 to 4003 | [Couples](#couples) |
-| 5000 to 5007 | [Teams](#teams) |
-| 6000 to 6005 | [Officials](#officials) |
-| 7000 to 7003 | [Results](#results) |
-| 8000 to 8009 | [Scores](#scores) |
-| 9000 to 9001 | [Persons](#persons) |
-| 9500 to 9503 | [Scrutineer](#scrutineer) |
-| 9600 to 9603 | [Age check](#age-check) |
-| 9700 to 9702 | [Ranking](#ranking) |
-| 10000 to 10001 | [Errors](#errors) |
-| 10100 | [Rate limiting](#rate-limiting) |
+| 1 to 8 | [General](#user-content-general) |
+| 100 to 101 | [Authorisation](#user-content-authorisation) |
+| 1000 to 1025 | [Participants](#user-content-participants) |
+| 2000 to 2003 | [Schedule](#user-content-schedule) |
+| 3000 to 3020 | [Competitions](#user-content-competitions) |
+| 4000 to 4003 | [Couples](#user-content-couples) |
+| 5000 to 5007 | [Teams](#user-content-teams) |
+| 6000 to 6005 | [Officials](#user-content-officials) |
+| 7000 to 7003 | [Results](#user-content-results) |
+| 8000 to 8009 | [Scores](#user-content-scores) |
+| 9000 to 9001 | [Persons](#user-content-persons) |
+| 9500 to 9503 | [Scrutineer](#user-content-scrutineer) |
+| 9600 to 9603 | [Age check](#user-content-age-check) |
+| 9700 to 9702 | [Ranking](#user-content-ranking) |
+| 10000 to 10001 | [Errors](#user-content-errors) |
+| 10100 | [Rate limiting](#user-content-rate-limiting) |
 
 ### General
 
