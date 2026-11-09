@@ -470,11 +470,7 @@ This attribute only applies when OnScale3/OnScaleSkating scores are used and is 
 
 The score type depends on the judging system used for this round. See below all suported types:
 
-Several AJS (Absolute Judging System) score types below use **AJS averaging**: per component, the scores further from the median than the round's `maxDeviation` are dropped and the rest are averaged. The dance score is the sum of the component averages minus the chairman's reduction.
-
 ### Marks score
-
-Preliminary rounds of the Skating system (`mark`). Each adjudicator gives a mark (cross) to every participant they want to recall; the participants with the most marks go through. Used in Standard, Latin, Ten Dance, Solo and most other partner dances.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -501,8 +497,6 @@ If a couple "is set" for a round it is necessary that the couples receives a mar
 
 ### Final score
 
-The Skating system final (`final`). Each adjudicator places every finalist per dance (1, 2, 3, ...); the places are evaluated with the Skating rules (majority, rules 5 to 11). Used in the same disciplines as Marks.
-
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
 <td>adjudicator</td>
@@ -520,8 +514,6 @@ The Skating system final (`final`). Each adjudicator places every finalist per d
 </tr></tbody></table>
 
 ### On-Scale score
-
-AJS 1.0 (`onScale`). Five components (PB, QM, MM, PS, CP); per component the highest and lowest score are dropped and the rest averaged. The dance score is the sum of the five averages minus the reduction. Used in Standard and Latin in 2012 only.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -577,8 +569,6 @@ In case of a reduction it is the official id of the chairman.</td>
 
 ### On-Scale IDO score
 
-Four components (`onScaleIdo`: T, C, I, S, where S is only scored in show dance). Per component the highest and lowest score are dropped, the rest averaged and summed, minus the reduction. Used once (Salsa, 2013).
-
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
 <td>adjudicator</td>
@@ -625,16 +615,6 @@ In case of a reduction it is the official id of the chairman.</td>
 </tr></tbody></table>
 
 ### On-Scale score (Version 2.0/2.1/3.0/Skating)
-
-Four components (TQ, MM, PS, CP), used by three kinds:
-
-* **OnScale 2** (`onScale2`), used in Standard, Latin, Ten Dance, Show Dance and Formation from 2013 to 2017. The calculation depends on the panel:
-  * 5 or more scores per component (AJS 1.5): the highest and lowest are dropped, the rest averaged.
-  * 3 scores per component, before 2014 (AJS 2.0): the highest and lowest count half, the middle one full.
-  * 3 scores per component, from 2014 (AJS 2.1): weighted average, the outer scores weighted by their distance d to the middle score (1 / (1 + d²)).
-  * In show dance CP counts 1.5 times.
-* **OnScale 3** (`onScale3`): AJS 3.0 with AJS averaging. Group dances use only TQ and MM, each counted double; in show dance CP counts 1.5 times. Used since 2017 in Standard, Latin, Choreographic, Formation, Show Dance, Salsa and Bachata.
-* **OnScale Skating** (`onScaleSkating`): each adjudicator's four component scores become four places per participant, which are evaluated with the Skating system (marks and `recalls` in preliminary rounds, the Skating rules in the final). Used in Standard and Latin since 2024.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -683,8 +663,6 @@ In case of a reduction it is the official id of the chairman.</td>
 
 ### On-Scale Disco score
 
-Three components (`onScaleDisco`: T, C, P). The dance score is the plain sum of every adjudicator's three scores, nothing is dropped. Used in Disco Dance.
-
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
 <td>adjudicator</td>
@@ -718,8 +696,6 @@ Three components (`onScaleDisco`: T, C, P). The dance score is the plain sum of 
 
 ### Disco Tie Break score
 
-Each adjudicator ranks the tied participants of a Disco round to break the tie (`discoTieBreak`).
-
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
 <td>adjudicator</td>
@@ -740,7 +716,7 @@ Each adjudicator ranks the tied participants of a Disco round to break the tie (
 
 ### On-Scale Disco 3 score
 
-Three components (`onScaleDisco3`: T, C, P) with AJS averaging. Used since 2025 in Disco Dance, Acrobatic Disco Dance, Jazz Dance, Show Dance and Modern & Contemporary.
+Same as OnScaleDisco but with AJS calculation
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -775,7 +751,7 @@ Three components (`onScaleDisco3`: T, C, P) with AJS averaging. Used since 2025 
 
 ### On-Scale MTC score
 
-Three components (`onScaleMtc`: Technique, Musicality, Creativity) with AJS averaging. Used in Hip-Hop Choreography.
+Score with 3 components usign AJS. Used in Hip-Hop.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -810,7 +786,7 @@ Three components (`onScaleMtc`: Technique, Musicality, Creativity) with AJS aver
 
 ### On-Scale TCPS score
 
-Three or four components (`onScaleTcps`: Technique, Choreography, Performance, optional Show) with AJS averaging. Used in Modern & Contemporary, Jazz Dance and Show Dance (Stage).
+Score with 3 or 4 components usign AJS. Used in Stage Dances.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -852,7 +828,7 @@ Three or four components (`onScaleTcps`: Technique, Choreography, Performance, o
 
 ### On-Scale TVOEM score
 
-Five components (`hipHop`: Technique, Vocabulary, Originality, Execution, Musicality) with AJS averaging. Used in Hip-Hop.
+Score with 5 components usign AJS. Used in HipHop.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -900,8 +876,6 @@ Five components (`hipHop`: Technique, Vocabulary, Originality, Execution, Musica
 </tbody></table>
 
 ### Trivium score
-
-Breaking battles (`trivium`). Per adjudicator and round, six faders (Technique, Variety, Performativity, Musicality, Creativity, Personality) plus deductions (crashes, misbehaviour, repeats, bites); the side with the higher total gets the adjudicator's vote. More votes win the round, more rounds won win the battle. Used in Breaking from 2017 to 2023.
 
 The fader values must always be zero or greater. This means that a positive fader value belongs to participant 2 (red) and negative values belog to participant 1 (blue) and must be multiplied by -1.
 
@@ -1097,8 +1071,6 @@ In Preliminary mode: In which battle these scores have been given
 
 ### WDSF Breaking score
 
-Breaking battles (`wdsfbreaking`). Per adjudicator and round, the five faders (Technique, Vocabulary, Originality, Execution, Musicality) are each divided by 5 and summed, minus the misbehaviour percentage, plus the routine percentage; the side with the higher total gets the adjudicator's vote (an equal total goes to blue). More votes win the round, more rounds won win the battle. Used in Breaking and Hip-Hop Freestyle since 2023.
-
 Percent values are converted to decimal, where 100% is 100;
 The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
@@ -1228,8 +1200,6 @@ In Preliminary mode: In which battle have these scores been given
 
 ### Threefold score
 
-Breaking battles (`threefold`). Per adjudicator and round, three faders (Physical, Interpretation, Artistic); the side with the higher total gets the adjudicator's vote. More votes win the round, more rounds won win the battle. Used in Breaking from 2022 to 2024.
-
 Percent values are converted to integer, where 100% is 100;
 The "name" property on the "round" element (see above) indicates:
 * in TopX mode: on what level of the bracket these scores have been given.
@@ -1321,8 +1291,6 @@ In Preliminary mode: In which battle have these scores been given
 
 ### BreakingSeed score
 
-Pre-selection by rank (`breakingseed`). Each adjudicator ranks the athletes; the lowest sum of ranks seeds first. Used in Breaking from 2022 to 2023.
-
 Valid round names are either numeric or:
 * PreSeed
 
@@ -1346,8 +1314,6 @@ Valid round names are either numeric or:
 </tbody></table>
 
 ### BreakingSeedByScore score
-
-Pre-selection by score (`breakingseedbyscore`). Each adjudicator gives a score; the average of the counted scores (not ignored, not tie-break) seeds the highest first, the average of the tie-break scores decides ties. Used in Breaking and Hip-Hop Freestyle since 2023.
 
 Valid round names are either numeric or:
 * PreSeed
@@ -1382,7 +1348,7 @@ Valid round names are either numeric or:
 
 ### e-Sports AI score
 
-One score per participant and dance (`esportsAI`), given by a single AI judge. The dance score is that score, the participant's total is the sum over all dances. Used in e-Sports.
+One score per participant and dance, given by a single AI judge. The dance score is that score, the participant's total is the sum over all dances. Used in e-Sports.
 
 Exactly one score per dance is required (otherwise Conflict, message id 8008), and the score must be between 0 and 100 with at most 3 decimals (otherwise Conflict, message id 8009).
 
