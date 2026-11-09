@@ -21,6 +21,7 @@
       * [WdsfBreaking](#wdsf-breaking-score)
       * [BreakingSeed](#breakingseed-score)
       * [BreakingSeedByScore](#breakingseedbyscore-score)
+      * [EsportsAI](#e-sports-ai-score)
    * [Batch Result Upload](#applicationvndworlddancesportresult)
    * [Couples](#applicationvndworlddancesportcouples)
    * [Couples export](#applicationvndworlddancesportcouplesexport)
@@ -1343,6 +1344,30 @@ Valid round names are either numeric or:
 
 </tbody></table>
 
+
+
+### e-Sports AI score
+
+One score per participant and dance, given by a single AI judge. The dance score is that score, the participant's total is the sum over all dances. Used in e-Sports.
+
+Exactly one score per dance is required (otherwise Conflict, message id 8008), and the score must be between 0 and 100 with at most 3 decimals (otherwise Conflict, message id 8009).
+
+<table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
+<tr>
+<td>adjudicator</td>
+<td>int</td>
+<td>The competition official id of the adjudicator who has given this score.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>score</td>
+<td>decimal</td>
+<td>The score from 0 to 100 with at most 3 decimals.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody></table>
 
 
 ### Links
