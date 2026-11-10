@@ -1293,8 +1293,12 @@ In Preliminary mode: In which battle have these scores been given
 
 ### BreakingSeed score
 
-Valid round names are either numeric or:
-* PreSeed
+A pre-selection is danced in up to three rounds. Valid round names are:
+* PreSeed: the initial round, with any number of athletes
+* PreSeedTop64: the Top 64
+* PreSeedTop32: the Top 32
+
+Upload every round danced in the same participant write, each as its own round.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>
@@ -1317,8 +1321,12 @@ Valid round names are either numeric or:
 
 ### BreakingSeedByScore score
 
-Valid round names are either numeric or:
-* PreSeed
+A pre-selection is danced in up to three rounds. Valid round names are:
+* PreSeed: the initial round, with any number of athletes
+* PreSeedTop64: the Top 64
+* PreSeedTop32: the Top 32
+
+Upload every round danced in the same participant write, each as its own round.
 
 <table><colgroup><col><col><col><col><col></colgroup><tbody><tr><th>Name</th><th>Type</th><th>Description</th><th>Writable</th><th>Creatable</th></tr>
 <tr>

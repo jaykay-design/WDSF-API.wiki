@@ -1,5 +1,16 @@
 Changes to the v2 API, newest first.
 
+## 2026-11-10: pre-selection in several rounds (v1 and v2)
+
+A Breaking pre-selection (`breakingseed` and `breakingseedbyscore` scores) can now be uploaded in up to
+three rounds: `PreSeed` (the initial round, any number of athletes), `PreSeedTop64` and `PreSeedTop32`.
+Send each round as its own `round` of the participant, with the round name as its `name`; as before, a
+participant write replaces all of the participant's rounds, so include every round danced. Both the v1
+(`/api/1/participant`) and the v2 API (`/api/2/participant`) accept the two new names. The public
+pre-selection page lists the rounds smallest first, and the battles that follow take each athlete's
+place in the smallest round they reached as the pre-selection position. Clients that upload a single
+`PreSeed` round need no change.
+
 ## 2026-11-02: coaches on participants (v2 only)
 
 **v2 only.** The legacy v1 API (`/api/1/participant`) does not carry these fields and will not get
