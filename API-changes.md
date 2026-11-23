@@ -11,12 +11,17 @@ changed. The legacy v1 API (`/api/1/participant`) does not carry it.
 
 A Breaking pre-selection (`breakingseed` and `breakingseedbyscore` scores) can now be uploaded in up to
 three rounds: `PreSeed` (the initial round, any number of athletes), `PreSeedTop64` and `PreSeedTop32`.
-Send each round as its own `round` of the participant, with the round name as its `name`; as before, a
-participant write replaces all of the participant's rounds, so include every round danced. Both the v1
-(`/api/1/participant`) and the v2 API (`/api/2/participant`) accept the two new names. The public
-pre-selection page lists the rounds smallest first, and the battles that follow take each athlete's
+The public pre-selection page lists the rounds smallest first, and the battles that follow take each athlete's
 place in the smallest round they reached as the pre-selection position. Clients that upload a single
 `PreSeed` round need no change.
+
+## 2026-11-09: plural media types for the group and schedule lists
+
+`GET /api/2/group` now answers `application/vnd.worlddancesport.groups` and `GET /api/2/schedule`
+`application/vnd.worlddancesport.schedules` (plus `+json` / `+xml`), so a list no longer shares its
+media type with a single entry (`…group`, `…schedule`, unchanged). The bodies are unchanged, and so
+are the request types of the schedule writes. A client that picks the model by Content-Type should
+accept both the plural and the former singular type for the two lists.
 
 ## 2026-11-02: coaches on participants (v2 only)
 
@@ -34,15 +39,20 @@ discipline, ordered by surname: `min`, `name`, `surname`, `discipline` (the disc
 `blocked` (true for an adjudicator of a competition in the same event group) and a `link` to
 `/api/2/person/{min}` (rel `coach/person`). Empty when there is none.
 
-## 2026-11-01: coach licences (new licence type and status)
+Coaches come from the ITC licensing pilot: an ITC licence holder and the athletes confirm the link
+per discipline in My WDSF. A Ten Dance competition takes Ten Dance links only. Every token sees
+both fields; nothing else on the two endpoints changed.
 
-`GET /api/2/person/{min}` and the person list can now return a licence with `type` = `Coach` and,
-for coaches only, `status` = `Provisional` (a coach licence granted but not yet certified by the
-WDSF Academy; it is in good standing). A coach licence carries no disciplines and no grade. The
-`type` and `status` filters of `GET /api/2/person` accept the two new values; the default
-`status=Active` filter does not include `Provisional`, so pass it explicitly to list provisional
-coaches. The person export's "active licences" summary counts a Provisional coach licence as
-active. People whose only licence is a coach licence are retrievable by MIN like anyone else.
+## 2026-11-01: ITC licences (new licence type and status)
+
+`GET /api/2/person/{min}` and the person list can now return a licence with `type` = `ITC`
+(Instructor / Trainer / Coach) and, for ITC licences only, `status` = `Provisional` (granted but
+not yet certified by the WDSF Academy; it is in good standing). An ITC licence carries no
+disciplines; its `grade` is the level: `C` Instructor, `B` Trainer, `A` Coach (the current pilot
+issues `A` only). The `type` and `status` filters of `GET /api/2/person` accept the two new
+values; the default `status=Active` filter does not include `Provisional`, so pass it explicitly
+to list provisional ITC licences. The person export's "active licences" summary counts a Provisional ITC licence as
+active. People whose only licence is an ITC licence are retrievable by MIN like anyone else.
 
 ## 2026-10-29: e-mail addresses on the person detail
 
@@ -118,6 +128,13 @@ id, or new id 1025 (`Participant_NotEligible`); `error` lists every broken rule.
 ## 2026-09-26: Grand Slams through the CRS only
 
 New Grand Slam entries through the API are refused: `409`, id 1022 (`Participant_CrsOnly`).
+
+## 2026-09-08: country code and member body
+
+`GET /api/2/country` carries two new fields per country: `iso2Code` (ISO 3166-1 alpha-2) and
+`isActiveNMB` (the country has an active WDSF member body). In XML each country is now a set of
+elements, `<country><Name>GER</Name><Iso2Code>DE</Iso2Code><IsActiveNMB>true</IsActiveNMB></country>`,
+instead of v1's `<country>GER</country>`: XML clients read the name from `Name`. JSON keeps `name`.
 
 ## 2026-08-28: XML line breaks; export fix
 
