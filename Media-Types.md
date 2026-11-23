@@ -391,6 +391,13 @@ Valid values are:
 <td>no</td>
 </tr>
 <tr>
+<td>athletes</td>
+<td>list of athlete</td>
+<td>The athletes of the participant: one for a single, man and woman for a couple, the members of a team (v2 only, detail only; XML items are named `AthleteInfoViewModel`). Each athlete has `name`, `surname`, `min`, `country`, `yearOfBirth` (0 when the birth date is unknown) and `email` (scrutiny and service-provider tokens only, omitted otherwise).</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
 <td>rounds</td>
 <td>list of round</td>
 <td>the results for this participant</td>

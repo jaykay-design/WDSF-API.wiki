@@ -1,5 +1,12 @@
 Changes to the v2 API, newest first.
 
+## 2026-11-23: year of birth of a participant's athletes (v2 only)
+
+`GET /api/2/participant/{participantId}` returns a new `yearOfBirth` field (a number; XML:
+`<yearOfBirth>`) on every entry of `athletes`, for single, couple and team participants alike.
+It is `0` when the athlete's birth date is unknown. Every token sees it; nothing else on the endpoint
+changed. The legacy v1 API (`/api/1/participant`) does not carry it.
+
 ## 2026-11-10: pre-selection in several rounds (v1 and v2)
 
 A Breaking pre-selection (`breakingseed` and `breakingseedbyscore` scores) can now be uploaded in up to
