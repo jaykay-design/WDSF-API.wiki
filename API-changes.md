@@ -1,5 +1,14 @@
 Changes to the v2 API, newest first.
 
+## 2026-12-01: Hip Hop athletes carry a nickname
+
+A person holding a Hip Hop athlete licence is now presented the way a Breaking person is: `nickname`
+holds the artist name, and `name` and `surname` hold the real given and family name (as in the
+passport). Until now such a person came back with the artist name in `name`, an empty `surname` and
+no `nickname`. This applies to `GET /api/2/person/{min}` and `GET /api/2/person/export`; the person
+list (`GET /api/2/person`) is unchanged. Hip Hop officials, and everyone without a Breaking or Hip Hop
+licence, are unchanged too. The legacy v1 API (`/api/1/person`) follows with its next deployment.
+
 ## 2026-11-23: year of birth of a participant's athletes (v2 only)
 
 `GET /api/2/participant/{participantId}` returns a new `yearOfBirth` field (a number; XML:

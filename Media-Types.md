@@ -2053,9 +2053,9 @@ This media type contains a list of all active persons. It is designed to use the
 <td>no</td>
 </tr>
 <tr>
-<td>nicknam</td>
+<td>nickname</td>
 <td>string</td>
-<td>The nickname of the person (if available)</td>
+<td>The artist name of a Breaking person or a Hip Hop athlete (name and surname then hold the real name); empty otherwise</td>
 <td>no</td>
 <td>no</td>
 </tr>
@@ -2090,6 +2090,13 @@ This media type contains a list of persons.
 <td>id</td>
 <td>int</td>
 <td>The Id of the person (MIN)</td>
+<td>no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>nickname</td>
+<td>string</td>
+<td>The artist name of a Breaking person or a Hip Hop athlete (name and surname then hold the real name); empty otherwise</td>
 <td>no</td>
 <td>no</td>
 </tr>
