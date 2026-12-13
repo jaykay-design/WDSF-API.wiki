@@ -1,5 +1,20 @@
 Changes to the v2 API, newest first.
 
+## 2026-12-13: marks requested in OnScaleSkating rounds (v1 and v2)
+
+A round of OnScaleSkating scores takes a new optional attribute `marksRequested` (a number; XML: the
+`marksRequested` attribute of `<round>`): how many marks (crosses) each adjudicator was asked for. Send it
+only when it differs from `recalls`, which keeps its meaning (how many participants are recalled to the
+next round). That happens after a tie at the cut-off: with 10 marks asked and two couples tied for 10th
+place, 11 couples go through, so the round is sent with `recalls` 11 and `marksRequested` 10.
+
+The public scores page draws each adjudicator's crosses from the marks requested, falling back to
+`recalls` when the round has none. Without the attribute a tie at the cut-off showed one cross too many
+per adjudicator, which could break the tie on the page. A round uploaded with `recalls` but without
+`marksRequested` drops a value an earlier upload stored for it. The participant detail
+(`GET /api/2/participant/{participantId}`, `GET /api/1/participant/{participantId}`) returns
+`marksRequested` only for rounds that have it. Clients that never send it need no change.
+
 ## 2026-12-01: Hip Hop athletes carry a nickname
 
 A person holding a Hip Hop athlete licence is now presented the way a Breaking person is: `nickname`
