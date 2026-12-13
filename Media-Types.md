@@ -437,6 +437,13 @@ For Breaking, please see Trivium, Threefold, WDSF Breaking and BreakingSeed type
 <td>yes</td>
 </tr>
 <tr>
+<td>marksRequested</td>
+<td>integer</td>
+<td>Optional. How many marks (crosses) each adjudicator was asked for. Send it only when it differs from <code>recalls</code>, after a tie at the cut-off (10 marks asked, two couples tied for 10th place: <code>recalls</code> 11, <code>marksRequested</code> 10). The scores page draws the crosses from it, falling back to <code>recalls</code>. Only applies to OnScaleSkating scores.</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
 <td>dances</td>
 <td>list of dance</td>
 <td>The dances of this round</td>
